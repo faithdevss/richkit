@@ -9,7 +9,10 @@ import { seoPlugin } from './seo-plugin'
 // at build time. The Pages workflow derives it from GITHUB_REPOSITORY, which
 // keeps this working if the repo is ever renamed. Unset (Vercel, dev) means
 // the site is at the domain root.
-const base = process.env.VITE_BASE ?? '/'
+// configure-pages reports the base without a trailing slash ("/richkit"); the
+// SEO plugin joins paths onto it, so normalise to always end in one.
+const rawBase = process.env.VITE_BASE ?? '/'
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
 
 // Absolute origin for canonical and sitemap URLs. The Pages workflow passes the
 // real one (custom domain or github.io); this default only matters locally.
