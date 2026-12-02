@@ -1,5 +1,12 @@
 # @richkitjs/docx
 
+## 0.5.0
+
+### Patch Changes
+
+- Updated dependencies [4b3d536]
+  - @richkitjs/license@0.5.0
+
 ## 0.4.0
 
 ### Patch Changes

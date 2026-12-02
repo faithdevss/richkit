@@ -1,5 +1,18 @@
 # @richkitjs/editors-pro
 
+## 0.5.0
+
+### Patch Changes
+
+- Updated dependencies [4b3d536]
+  - @richkitjs/license@0.5.0
+  - @richkitjs/docx@0.5.0
+  - @richkitjs/extension-ai@0.5.0
+  - @richkitjs/extension-comments@0.5.0
+  - @richkitjs/extension-track-changes@0.5.0
+  - @richkitjs/react@0.5.1
+  - @richkitjs/editors@0.5.1
+
 ## 0.4.0
 
 ### Minor Changes

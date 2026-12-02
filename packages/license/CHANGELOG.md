@@ -1,5 +1,11 @@
 # @richkitjs/license
 
+## 0.5.0
+
+### Minor Changes
+
+- 4b3d536: Add a free `solo` plan. A solo key removes the unlicensed badge, covers every release and carries a signed `expires` date; once it passes, verification reports `lapsed` and the badge returns, so the sole-developer claim is renewed each year.
+
 ## 0.4.0
 
 No changes in this release.
