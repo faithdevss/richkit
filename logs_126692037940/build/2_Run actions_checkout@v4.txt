@@ -1,0 +1,73 @@
+﻿2026-12-02T09:01:34.3825982Z ##[group]Run actions/checkout@v4
+2026-12-02T09:01:34.3827271Z with:
+2026-12-02T09:01:34.3828108Z   repository: faithdevss/richkit
+2026-12-02T09:01:34.3834483Z   token: ***
+2026-12-02T09:01:34.3835270Z   ssh-strict: true
+2026-12-02T09:01:34.3836013Z   ssh-user: git
+2026-12-02T09:01:34.3836747Z   persist-credentials: true
+2026-12-02T09:01:34.3837596Z   clean: true
+2026-12-02T09:01:34.3838335Z   sparse-checkout-cone-mode: true
+2026-12-02T09:01:34.3839240Z   fetch-depth: 1
+2026-12-02T09:01:34.3839975Z   fetch-tags: false
+2026-12-02T09:01:34.3840881Z   show-progress: true
+2026-12-02T09:01:34.3841712Z   lfs: false
+2026-12-02T09:01:34.3842421Z   submodules: false
+2026-12-02T09:01:34.3843179Z   set-safe-directory: true
+2026-12-02T09:01:34.3844041Z   allow-unsafe-pr-checkout: false
+2026-12-02T09:01:34.3845124Z ##[endgroup]
+2026-12-02T09:01:36.4786700Z Syncing repository: faithdevss/richkit
+2026-12-02T09:01:36.4789115Z ##[group]Getting Git version info
+2026-12-02T09:01:36.4789697Z Working directory is '/home/runner/work/richkit/richkit'
+2026-12-02T09:01:36.4791180Z [command]/usr/bin/git version
+2026-12-02T09:01:36.4791580Z git version 2.56.1
+2026-12-02T09:01:36.4797962Z ##[endgroup]
+2026-12-02T09:01:36.4808828Z Temporarily overriding HOME='/home/runner/work/_temp/fda499d8-0b51-4780-9643-3c1abb90b9d2' before making global git config changes
+2026-12-02T09:01:36.4809947Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T09:01:36.4812798Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/richkit/richkit
+2026-12-02T09:01:36.5257705Z Deleting the contents of '/home/runner/work/richkit/richkit'
+2026-12-02T09:01:36.5260995Z ##[group]Initializing the repository
+2026-12-02T09:01:36.5264445Z [command]/usr/bin/git init /home/runner/work/richkit/richkit
+2026-12-02T09:01:36.5886881Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T09:01:36.5888201Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T09:01:36.5888746Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T09:01:36.5889197Z hint: call:
+2026-12-02T09:01:36.5889442Z hint:
+2026-12-02T09:01:36.5889785Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T09:01:36.5890129Z hint:
+2026-12-02T09:01:36.5890707Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T09:01:36.5891211Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T09:01:36.5891612Z hint:
+2026-12-02T09:01:36.5891866Z hint: 	git branch -m <name>
+2026-12-02T09:01:36.5892162Z hint:
+2026-12-02T09:01:36.5892548Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T09:01:36.5903718Z Initialized empty Git repository in /home/runner/work/richkit/richkit/.git/
+2026-12-02T09:01:36.5912084Z [command]/usr/bin/git remote add origin https://github.com/faithdevss/richkit
+2026-12-02T09:01:36.5956779Z ##[endgroup]
+2026-12-02T09:01:36.5957777Z ##[group]Disabling automatic garbage collection
+2026-12-02T09:01:36.5959108Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T09:01:36.5981032Z ##[endgroup]
+2026-12-02T09:01:36.5981808Z ##[group]Setting up auth
+2026-12-02T09:01:36.5986036Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T09:01:36.6007210Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T09:01:36.7356383Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T09:01:36.7378596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T09:01:36.7551407Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T09:01:36.7573432Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T09:01:36.7746082Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T09:01:36.7772255Z ##[endgroup]
+2026-12-02T09:01:36.7772799Z ##[group]Fetching the repository
+2026-12-02T09:01:36.7779630Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4b3d5365325ae278873d6864dc01fcc3a2f8a295:refs/remotes/origin/main
+2026-12-02T09:01:38.0386823Z From https://github.com/faithdevss/richkit
+2026-12-02T09:01:38.0387541Z  * [new ref]         4b3d5365325ae278873d6864dc01fcc3a2f8a295 -> origin/main
+2026-12-02T09:01:38.0389387Z ##[endgroup]
+2026-12-02T09:01:38.0390003Z ##[group]Determining the checkout info
+2026-12-02T09:01:38.0392270Z ##[endgroup]
+2026-12-02T09:01:38.0396594Z [command]/usr/bin/git sparse-checkout disable
+2026-12-02T09:01:38.0438663Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-02T09:01:38.0459137Z ##[group]Checking out the ref
+2026-12-02T09:01:38.0462339Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-02T09:01:38.0816705Z Switched to a new branch 'main'
+2026-12-02T09:01:38.0826070Z branch 'main' set up to track 'origin/main'.
+2026-12-02T09:01:38.0830076Z ##[endgroup]
+2026-12-02T09:01:38.0871014Z [command]/usr/bin/git log -1 --format=%H
+2026-12-02T09:01:38.0883340Z 4b3d5365325ae278873d6864dc01fcc3a2f8a295

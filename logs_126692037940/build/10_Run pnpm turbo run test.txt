@@ -1,0 +1,1563 @@
+﻿2026-12-02T09:04:22.1318434Z ##[group]Run pnpm turbo run test
+2026-12-02T09:04:22.1318700Z [36;1mpnpm turbo run test[0m
+2026-12-02T09:04:22.1350985Z shell: /usr/bin/bash -e {0}
+2026-12-02T09:04:22.1351252Z env:
+2026-12-02T09:04:22.1351462Z   PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+2026-12-02T09:04:22.1351701Z ##[endgroup]
+2026-12-02T09:04:22.4059574Z 
+2026-12-02T09:04:22.4068101Z    • Packages in scope: @richkitjs/ai-anthropic, @richkitjs/ai-openai, @richkitjs/core, @richkitjs/docx, @richkitjs/editors, @richkitjs/editors-pro, @richkitjs/extension-ai, @richkitjs/extension-blockquote, @richkitjs/extension-bold, @richkitjs/extension-bookmark, @richkitjs/extension-bullet-list, @richkitjs/extension-callout, @richkitjs/extension-case-change, @richkitjs/extension-code, @richkitjs/extension-code-block, @richkitjs/extension-comments, @richkitjs/extension-drag-handle, @richkitjs/extension-embed, @richkitjs/extension-find-replace, @richkitjs/extension-hard-break, @richkitjs/extension-heading, @richkitjs/extension-highlight, @richkitjs/extension-history, @richkitjs/extension-horizontal-rule, @richkitjs/extension-image, @richkitjs/extension-italic, @richkitjs/extension-line-height, @richkitjs/extension-link, @richkitjs/extension-list-item, @richkitjs/extension-markdown-shortcuts, @richkitjs/extension-math, @richkitjs/extension-media, @richkitjs/extension-mention, @richkitjs/extension-ordered-list, @richkitjs/extension-page-break, @richkitjs/extension-paragraph, @richkitjs/extension-paste-handler, @richkitjs/extension-placeholder, @richkitjs/extension-slash-commands, @richkitjs/extension-strike, @richkitjs/extension-subscript, @richkitjs/extension-superscript, @richkitjs/extension-table, @richkitjs/extension-task-list, @richkitjs/extension-text-align, @richkitjs/extension-text-style, @richkitjs/extension-toggle, @richkitjs/extension-track-changes, @richkitjs/extension-typography, @richkitjs/extension-underline, @richkitjs/extension-word-count, @richkitjs/html, @richkitjs/license, @richkitjs/markdown, @richkitjs/react, @richkitjs/starter-kit, @richkitjs/vue, e2e, integration-tests, playground, showcase
+2026-12-02T09:04:22.4074666Z    • Running test in 61 packages
+2026-12-02T09:04:22.4074984Z    • Remote caching disabled
+2026-12-02T09:04:22.4075149Z 
+2026-12-02T09:04:22.4261011Z ##[group]@richkitjs/core:build
+2026-12-02T09:04:22.4262629Z cache hit, replaying logs b8f029da22901a4b
+2026-12-02T09:04:22.4264000Z 
+2026-12-02T09:04:22.4264451Z > @richkitjs/core@0.3.0 build /home/runner/work/richkit/richkit/packages/core
+2026-12-02T09:04:22.4264978Z > tsup
+2026-12-02T09:04:22.4265181Z 
+2026-12-02T09:04:22.4265635Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4266138Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4266682Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4267414Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/core/tsup.config.ts
+2026-12-02T09:04:22.4268038Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4268462Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4268919Z [34mESM[39m Build start
+2026-12-02T09:04:22.4269295Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4269793Z [32mESM[39m [1mdist/index.js     [22m[32m21.92 KB[39m
+2026-12-02T09:04:22.4271063Z [32mESM[39m [1mdist/index.js.map [22m[32m61.66 KB[39m
+2026-12-02T09:04:22.4271600Z [32mESM[39m ⚡️ Build success in 873ms
+2026-12-02T09:04:22.4272137Z [32mCJS[39m [1mdist/index.cjs     [22m[32m22.82 KB[39m
+2026-12-02T09:04:22.4272732Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m61.92 KB[39m
+2026-12-02T09:04:22.4273239Z [32mCJS[39m ⚡️ Build success in 874ms
+2026-12-02T09:04:22.4273643Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4274060Z [32mDTS[39m ⚡️ Build success in 1423ms
+2026-12-02T09:04:22.4274593Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m10.98 KB[39m
+2026-12-02T09:04:22.4275168Z [32mDTS[39m [1mdist/index.d.cts [22m[32m10.98 KB[39m
+2026-12-02T09:04:22.4275801Z ##[endgroup]
+2026-12-02T09:04:22.4276332Z ##[group]@richkitjs/license:build
+2026-12-02T09:04:22.4276768Z cache hit, replaying logs d9f1e61f6d2762d4
+2026-12-02T09:04:22.4277284Z 
+2026-12-02T09:04:22.4277708Z > @richkitjs/license@0.4.0 build /home/runner/work/richkit/richkit/packages/license
+2026-12-02T09:04:22.4278229Z > tsup
+2026-12-02T09:04:22.4278422Z 
+2026-12-02T09:04:22.4278725Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4279199Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4279631Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4280523Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/license/tsup.config.ts
+2026-12-02T09:04:22.4281225Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4281648Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4282046Z [34mESM[39m Build start
+2026-12-02T09:04:22.4282414Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4282897Z [32mCJS[39m [1mdist/index.cjs     [22m[32m7.74 KB[39m
+2026-12-02T09:04:22.4283485Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m16.33 KB[39m
+2026-12-02T09:04:22.4284003Z [32mCJS[39m ⚡️ Build success in 24ms
+2026-12-02T09:04:22.4284536Z [32mESM[39m [1mdist/index.js     [22m[32m6.36 KB[39m
+2026-12-02T09:04:22.4285118Z [32mESM[39m [1mdist/index.js.map [22m[32m16.24 KB[39m
+2026-12-02T09:04:22.4285634Z [32mESM[39m ⚡️ Build success in 24ms
+2026-12-02T09:04:22.4286037Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4286451Z [32mDTS[39m ⚡️ Build success in 1303ms
+2026-12-02T09:04:22.4286965Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m4.29 KB[39m
+2026-12-02T09:04:22.4287531Z [32mDTS[39m [1mdist/index.d.cts [22m[32m4.29 KB[39m
+2026-12-02T09:04:22.4288119Z ##[endgroup]
+2026-12-02T09:04:22.4288608Z ##[group]@richkitjs/extension-find-replace:build
+2026-12-02T09:04:22.4289080Z cache hit, replaying logs 277b570e1add3611
+2026-12-02T09:04:22.4289371Z 
+2026-12-02T09:04:22.4289963Z > @richkitjs/extension-find-replace@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-find-replace
+2026-12-02T09:04:22.4290817Z > tsup
+2026-12-02T09:04:22.4291000Z 
+2026-12-02T09:04:22.4291309Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4291758Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4292974Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4293734Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-find-replace/tsup.config.ts
+2026-12-02T09:04:22.4294371Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4294771Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4295161Z [34mESM[39m Build start
+2026-12-02T09:04:22.4295517Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4295985Z [32mESM[39m [1mdist/index.js     [22m[32m5.83 KB[39m
+2026-12-02T09:04:22.4296499Z [32mESM[39m [1mdist/index.js.map [22m[32m11.70 KB[39m
+2026-12-02T09:04:22.4324042Z [32mESM[39m ⚡️ Build success in 87ms
+2026-12-02T09:04:22.4328248Z [32mCJS[39m [1mdist/index.cjs     [22m[32m7.36 KB[39m
+2026-12-02T09:04:22.4328725Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m11.77 KB[39m
+2026-12-02T09:04:22.4329188Z [32mCJS[39m ⚡️ Build success in 90ms
+2026-12-02T09:04:22.4329603Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4329892Z [32mDTS[39m ⚡️ Build success in 3560ms
+2026-12-02T09:04:22.4330879Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.4331315Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.4331864Z ##[endgroup]
+2026-12-02T09:04:22.4332247Z ##[group]@richkitjs/extension-math:build
+2026-12-02T09:04:22.4332583Z cache hit, replaying logs 6bfcf58c601f29db
+2026-12-02T09:04:22.4332762Z 
+2026-12-02T09:04:22.4333137Z > @richkitjs/extension-math@0.1.1 build /home/runner/work/richkit/richkit/packages/extension-math
+2026-12-02T09:04:22.4333565Z > tsup
+2026-12-02T09:04:22.4333688Z 
+2026-12-02T09:04:22.4333902Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4334274Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4334604Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4335223Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-math/tsup.config.ts
+2026-12-02T09:04:22.4335982Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4336302Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4336618Z [34mESM[39m Build start
+2026-12-02T09:04:22.4336910Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4337312Z [32mCJS[39m [1mdist/index.cjs     [22m[32m6.48 KB[39m
+2026-12-02T09:04:22.4337809Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m10.50 KB[39m
+2026-12-02T09:04:22.4338264Z [32mCJS[39m ⚡️ Build success in 48ms
+2026-12-02T09:04:22.4338705Z [32mESM[39m [1mdist/index.js     [22m[32m4.68 KB[39m
+2026-12-02T09:04:22.4339209Z [32mESM[39m [1mdist/index.js.map [22m[32m10.43 KB[39m
+2026-12-02T09:04:22.4339650Z [32mESM[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.4340005Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4340542Z [32mDTS[39m ⚡️ Build success in 3843ms
+2026-12-02T09:04:22.4341240Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.50 KB[39m
+2026-12-02T09:04:22.4341701Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.50 KB[39m
+2026-12-02T09:04:22.4342289Z ##[endgroup]
+2026-12-02T09:04:22.4342714Z ##[group]@richkitjs/extension-placeholder:build
+2026-12-02T09:04:22.4343136Z cache hit, replaying logs 59d2344876d10a45
+2026-12-02T09:04:22.4343334Z 
+2026-12-02T09:04:22.4343790Z > @richkitjs/extension-placeholder@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-placeholder
+2026-12-02T09:04:22.4344312Z > tsup
+2026-12-02T09:04:22.4344440Z 
+2026-12-02T09:04:22.4344638Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4345023Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4345381Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4346048Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-placeholder/tsup.config.ts
+2026-12-02T09:04:22.4346762Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4347081Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4347392Z [34mESM[39m Build start
+2026-12-02T09:04:22.4347658Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4348057Z [32mESM[39m [1mdist/index.js     [22m[32m896.00 B[39m
+2026-12-02T09:04:22.4348505Z [32mESM[39m [1mdist/index.js.map [22m[32m1.60 KB[39m
+2026-12-02T09:04:22.4348891Z [32mESM[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.4349294Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.98 KB[39m
+2026-12-02T09:04:22.4349799Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.63 KB[39m
+2026-12-02T09:04:22.4350170Z [32mCJS[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.4350647Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4350943Z [32mDTS[39m ⚡️ Build success in 3336ms
+2026-12-02T09:04:22.4351315Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m267.00 B[39m
+2026-12-02T09:04:22.4351744Z [32mDTS[39m [1mdist/index.d.cts [22m[32m267.00 B[39m
+2026-12-02T09:04:22.4352275Z ##[endgroup]
+2026-12-02T09:04:22.4352665Z ##[group]@richkitjs/markdown:build
+2026-12-02T09:04:22.4353013Z cache hit, replaying logs 6b07bbe9012b9230
+2026-12-02T09:04:22.4353185Z 
+2026-12-02T09:04:22.4353472Z > @richkitjs/markdown@0.2.0 build /home/runner/work/richkit/richkit/packages/markdown
+2026-12-02T09:04:22.4353827Z > tsup
+2026-12-02T09:04:22.4354136Z 
+2026-12-02T09:04:22.4354326Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4354678Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4354975Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4355554Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/markdown/tsup.config.ts
+2026-12-02T09:04:22.4356054Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4356369Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4356671Z [34mESM[39m Build start
+2026-12-02T09:04:22.4356946Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4357326Z [32mESM[39m [1mdist/index.js     [22m[32m13.36 KB[39m
+2026-12-02T09:04:22.4357796Z [32mESM[39m [1mdist/index.js.map [22m[32m28.93 KB[39m
+2026-12-02T09:04:22.4358205Z [32mESM[39m ⚡️ Build success in 63ms
+2026-12-02T09:04:22.4358620Z [32mCJS[39m [1mdist/index.cjs     [22m[32m15.26 KB[39m
+2026-12-02T09:04:22.4359198Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m29.18 KB[39m
+2026-12-02T09:04:22.4359582Z [32mCJS[39m ⚡️ Build success in 65ms
+2026-12-02T09:04:22.4359896Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4360217Z [32mDTS[39m ⚡️ Build success in 3506ms
+2026-12-02T09:04:22.4360764Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.86 KB[39m
+2026-12-02T09:04:22.4361222Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.86 KB[39m
+2026-12-02T09:04:22.4361751Z ##[endgroup]
+2026-12-02T09:04:22.4362148Z ##[group]@richkitjs/extension-list-item:build
+2026-12-02T09:04:22.4362512Z cache hit, replaying logs 94fb321502f50ebb
+2026-12-02T09:04:22.4362713Z 
+2026-12-02T09:04:22.4363122Z > @richkitjs/extension-list-item@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-list-item
+2026-12-02T09:04:22.4363623Z > tsup
+2026-12-02T09:04:22.4363752Z 
+2026-12-02T09:04:22.4363948Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4364343Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4364701Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4365363Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-list-item/tsup.config.ts
+2026-12-02T09:04:22.4365945Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4366286Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4366619Z [34mESM[39m Build start
+2026-12-02T09:04:22.4366917Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4367333Z [32mESM[39m [1mdist/index.js     [22m[32m949.00 B[39m
+2026-12-02T09:04:22.4367824Z [32mESM[39m [1mdist/index.js.map [22m[32m1.65 KB[39m
+2026-12-02T09:04:22.4368235Z [32mESM[39m ⚡️ Build success in 34ms
+2026-12-02T09:04:22.4368646Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.10 KB[39m
+2026-12-02T09:04:22.4369116Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.68 KB[39m
+2026-12-02T09:04:22.4369523Z [32mCJS[39m ⚡️ Build success in 36ms
+2026-12-02T09:04:22.4369845Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4370204Z [32mDTS[39m ⚡️ Build success in 3529ms
+2026-12-02T09:04:22.4370800Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m118.00 B[39m
+2026-12-02T09:04:22.4371278Z [32mDTS[39m [1mdist/index.d.cts [22m[32m118.00 B[39m
+2026-12-02T09:04:22.4371805Z ##[endgroup]
+2026-12-02T09:04:22.4372195Z ##[group]@richkitjs/docx:build
+2026-12-02T09:04:22.4372490Z cache hit, replaying logs c0d1b00e40d829d7
+2026-12-02T09:04:22.4372680Z 
+2026-12-02T09:04:22.4372946Z > @richkitjs/docx@0.4.0 build /home/runner/work/richkit/richkit/packages/docx
+2026-12-02T09:04:22.4373315Z > tsup
+2026-12-02T09:04:22.4373421Z 
+2026-12-02T09:04:22.4373630Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4374007Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4374324Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4374878Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/docx/tsup.config.ts
+2026-12-02T09:04:22.4375353Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4375689Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4375977Z [34mESM[39m Build start
+2026-12-02T09:04:22.4376234Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4376800Z [32mESM[39m [1mdist/index.js     [22m[32m10.49 KB[39m
+2026-12-02T09:04:22.4377287Z [32mESM[39m [1mdist/index.js.map [22m[32m21.67 KB[39m
+2026-12-02T09:04:22.4377711Z [32mESM[39m ⚡️ Build success in 43ms
+2026-12-02T09:04:22.4378158Z [32mCJS[39m [1mdist/index.cjs     [22m[32m12.69 KB[39m
+2026-12-02T09:04:22.4378658Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m21.67 KB[39m
+2026-12-02T09:04:22.4379095Z [32mCJS[39m ⚡️ Build success in 49ms
+2026-12-02T09:04:22.4379432Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4379789Z [32mDTS[39m ⚡️ Build success in 5502ms
+2026-12-02T09:04:22.4380228Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.47 KB[39m
+2026-12-02T09:04:22.4387988Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.47 KB[39m
+2026-12-02T09:04:22.4388568Z ##[endgroup]
+2026-12-02T09:04:22.4389172Z ##[group]@richkitjs/extension-comments:build
+2026-12-02T09:04:22.4389534Z cache hit, replaying logs 89dc45f26cb215a6
+2026-12-02T09:04:22.4389731Z 
+2026-12-02T09:04:22.4390114Z > @richkitjs/extension-comments@0.4.0 build /home/runner/work/richkit/richkit/packages/extension-comments
+2026-12-02T09:04:22.4390762Z > tsup
+2026-12-02T09:04:22.4390879Z 
+2026-12-02T09:04:22.4391124Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4391500Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4391829Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4392473Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-comments/tsup.config.ts
+2026-12-02T09:04:22.4393012Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4393337Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4393651Z [34mESM[39m Build start
+2026-12-02T09:04:22.4393925Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4394305Z [32mCJS[39m [1mdist/index.cjs     [22m[32m7.94 KB[39m
+2026-12-02T09:04:22.4394797Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m13.69 KB[39m
+2026-12-02T09:04:22.4395220Z [32mCJS[39m ⚡️ Build success in 73ms
+2026-12-02T09:04:22.4395663Z [32mESM[39m [1mdist/index.js     [22m[32m6.69 KB[39m
+2026-12-02T09:04:22.4396118Z [32mESM[39m [1mdist/index.js.map [22m[32m13.64 KB[39m
+2026-12-02T09:04:22.4396503Z [32mESM[39m ⚡️ Build success in 85ms
+2026-12-02T09:04:22.4396808Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4397120Z [32mDTS[39m ⚡️ Build success in 3640ms
+2026-12-02T09:04:22.4397530Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.47 KB[39m
+2026-12-02T09:04:22.4397961Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.47 KB[39m
+2026-12-02T09:04:22.4398469Z ##[endgroup]
+2026-12-02T09:04:22.4398868Z ##[group]@richkitjs/extension-drag-handle:build
+2026-12-02T09:04:22.4399224Z cache hit, replaying logs cc28a3dfb0294be7
+2026-12-02T09:04:22.4399412Z 
+2026-12-02T09:04:22.4399833Z > @richkitjs/extension-drag-handle@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-drag-handle
+2026-12-02T09:04:22.4400562Z > tsup
+2026-12-02T09:04:22.4400691Z 
+2026-12-02T09:04:22.4400910Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4401313Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4401627Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4402232Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-drag-handle/tsup.config.ts
+2026-12-02T09:04:22.4402768Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4403084Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4403392Z [34mESM[39m Build start
+2026-12-02T09:04:22.4403655Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4404050Z [32mCJS[39m [1mdist/index.cjs     [22m[32m9.93 KB[39m
+2026-12-02T09:04:22.4404508Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m18.17 KB[39m
+2026-12-02T09:04:22.4404925Z [32mCJS[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.4405318Z [32mESM[39m [1mdist/index.js     [22m[32m8.17 KB[39m
+2026-12-02T09:04:22.4405773Z [32mESM[39m [1mdist/index.js.map [22m[32m18.09 KB[39m
+2026-12-02T09:04:22.4406174Z [32mESM[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.4406691Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4407007Z [32mDTS[39m ⚡️ Build success in 3419ms
+2026-12-02T09:04:22.4407400Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m3.31 KB[39m
+2026-12-02T09:04:22.4407822Z [32mDTS[39m [1mdist/index.d.cts [22m[32m3.31 KB[39m
+2026-12-02T09:04:22.4408324Z ##[endgroup]
+2026-12-02T09:04:22.4408702Z ##[group]@richkitjs/extension-mention:build
+2026-12-02T09:04:22.4409072Z cache hit, replaying logs 540b629e507d74ef
+2026-12-02T09:04:22.4409274Z 
+2026-12-02T09:04:22.4409695Z > @richkitjs/extension-mention@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-mention
+2026-12-02T09:04:22.4410170Z > tsup
+2026-12-02T09:04:22.4410276Z 
+2026-12-02T09:04:22.4418606Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4419152Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4419661Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4420292Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-mention/tsup.config.ts
+2026-12-02T09:04:22.4421080Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4421398Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4421710Z [34mESM[39m Build start
+2026-12-02T09:04:22.4421978Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4422342Z [32mESM[39m [1mdist/index.js     [22m[32m4.95 KB[39m
+2026-12-02T09:04:22.4422767Z [32mESM[39m [1mdist/index.js.map [22m[32m10.62 KB[39m
+2026-12-02T09:04:22.4423175Z [32mESM[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.4423581Z [32mCJS[39m [1mdist/index.cjs     [22m[32m6.27 KB[39m
+2026-12-02T09:04:22.4424028Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m10.68 KB[39m
+2026-12-02T09:04:22.4424414Z [32mCJS[39m ⚡️ Build success in 55ms
+2026-12-02T09:04:22.4424711Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4425037Z [32mDTS[39m ⚡️ Build success in 3944ms
+2026-12-02T09:04:22.4425485Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.61 KB[39m
+2026-12-02T09:04:22.4425921Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.61 KB[39m
+2026-12-02T09:04:22.4426408Z ##[endgroup]
+2026-12-02T09:04:22.4426893Z ##[group]@richkitjs/extension-slash-commands:build
+2026-12-02T09:04:22.4427278Z cache hit, replaying logs 1e4403a26c2e07e9
+2026-12-02T09:04:22.4427472Z 
+2026-12-02T09:04:22.4427909Z > @richkitjs/extension-slash-commands@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-slash-commands
+2026-12-02T09:04:22.4428391Z > tsup
+2026-12-02T09:04:22.4428499Z 
+2026-12-02T09:04:22.4428706Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4429090Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4429429Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4430127Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-slash-commands/tsup.config.ts
+2026-12-02T09:04:22.4430932Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4431259Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4431559Z [34mESM[39m Build start
+2026-12-02T09:04:22.4431829Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4432236Z [32mESM[39m [1mdist/index.js     [22m[32m3.62 KB[39m
+2026-12-02T09:04:22.4432701Z [32mESM[39m [1mdist/index.js.map [22m[32m7.58 KB[39m
+2026-12-02T09:04:22.4433113Z [32mESM[39m ⚡️ Build success in 50ms
+2026-12-02T09:04:22.4433544Z [32mCJS[39m [1mdist/index.cjs     [22m[32m4.92 KB[39m
+2026-12-02T09:04:22.4433971Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m7.64 KB[39m
+2026-12-02T09:04:22.4434330Z [32mCJS[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.4434622Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4434978Z [32mDTS[39m ⚡️ Build success in 3044ms
+2026-12-02T09:04:22.4435446Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.20 KB[39m
+2026-12-02T09:04:22.4435952Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.20 KB[39m
+2026-12-02T09:04:22.4436420Z ##[endgroup]
+2026-12-02T09:04:22.4436805Z ##[group]@richkitjs/extension-word-count:build
+2026-12-02T09:04:22.4437167Z cache hit, replaying logs 6440f2539add80f0
+2026-12-02T09:04:22.4437357Z 
+2026-12-02T09:04:22.4437970Z > @richkitjs/extension-word-count@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-word-count
+2026-12-02T09:04:22.4438493Z > tsup
+2026-12-02T09:04:22.4438605Z 
+2026-12-02T09:04:22.4438822Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4439229Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4439585Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4440285Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-word-count/tsup.config.ts
+2026-12-02T09:04:22.4441104Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4441438Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4441754Z [34mESM[39m Build start
+2026-12-02T09:04:22.4442026Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4442410Z [32mESM[39m [1mdist/index.js     [22m[32m589.00 B[39m
+2026-12-02T09:04:22.4443019Z [32mESM[39m [1mdist/index.js.map [22m[32m1.21 KB[39m
+2026-12-02T09:04:22.4443445Z [32mESM[39m ⚡️ Build success in 42ms
+2026-12-02T09:04:22.4443861Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.61 KB[39m
+2026-12-02T09:04:22.4444324Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.25 KB[39m
+2026-12-02T09:04:22.4444729Z [32mCJS[39m ⚡️ Build success in 42ms
+2026-12-02T09:04:22.4445049Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4445394Z [32mDTS[39m ⚡️ Build success in 3315ms
+2026-12-02T09:04:22.4445861Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m401.00 B[39m
+2026-12-02T09:04:22.4446353Z [32mDTS[39m [1mdist/index.d.cts [22m[32m401.00 B[39m
+2026-12-02T09:04:22.4446862Z ##[endgroup]
+2026-12-02T09:04:22.4447282Z ##[group]@richkitjs/extension-track-changes:build
+2026-12-02T09:04:22.4447677Z cache hit, replaying logs 46523941b216122d
+2026-12-02T09:04:22.4447873Z 
+2026-12-02T09:04:22.4448341Z > @richkitjs/extension-track-changes@0.4.0 build /home/runner/work/richkit/richkit/packages/extension-track-changes
+2026-12-02T09:04:22.4448895Z > tsup
+2026-12-02T09:04:22.4449014Z 
+2026-12-02T09:04:22.4449234Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4449642Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4449987Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4453147Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-track-changes/tsup.config.ts
+2026-12-02T09:04:22.4453814Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4454135Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4454445Z [34mESM[39m Build start
+2026-12-02T09:04:22.4454702Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4455055Z [32mESM[39m [1mdist/index.js     [22m[32m14.97 KB[39m
+2026-12-02T09:04:22.4455512Z [32mESM[39m [1mdist/index.js.map [22m[32m29.63 KB[39m
+2026-12-02T09:04:22.4455940Z [32mESM[39m ⚡️ Build success in 106ms
+2026-12-02T09:04:22.4456345Z [32mCJS[39m [1mdist/index.cjs     [22m[32m16.43 KB[39m
+2026-12-02T09:04:22.4456812Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m29.72 KB[39m
+2026-12-02T09:04:22.4457206Z [32mCJS[39m ⚡️ Build success in 106ms
+2026-12-02T09:04:22.4457547Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4457890Z [32mDTS[39m ⚡️ Build success in 3715ms
+2026-12-02T09:04:22.4458331Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.4458794Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.4459333Z ##[endgroup]
+2026-12-02T09:04:22.4459702Z ##[group]@richkitjs/html:build
+2026-12-02T09:04:22.4460008Z cache hit, replaying logs b21264eb9cf0a2e8
+2026-12-02T09:04:22.4460203Z 
+2026-12-02T09:04:22.4460687Z > @richkitjs/html@0.2.0 build /home/runner/work/richkit/richkit/packages/html
+2026-12-02T09:04:22.4461081Z > tsup
+2026-12-02T09:04:22.4461199Z 
+2026-12-02T09:04:22.4461430Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4461813Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4462131Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4462693Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/html/tsup.config.ts
+2026-12-02T09:04:22.4463372Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4463685Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4463993Z [34mESM[39m Build start
+2026-12-02T09:04:22.4464261Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4464666Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.09 KB[39m
+2026-12-02T09:04:22.4465153Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m2.90 KB[39m
+2026-12-02T09:04:22.4465557Z [32mCJS[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.4491395Z [32mESM[39m [1mdist/index.js     [22m[32m979.00 B[39m
+2026-12-02T09:04:22.4491986Z [32mESM[39m [1mdist/index.js.map [22m[32m2.91 KB[39m
+2026-12-02T09:04:22.4492448Z [32mESM[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.4492801Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4493166Z [32mDTS[39m ⚡️ Build success in 2105ms
+2026-12-02T09:04:22.4493646Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.74 KB[39m
+2026-12-02T09:04:22.4494357Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.74 KB[39m
+2026-12-02T09:04:22.4494918Z ##[endgroup]
+2026-12-02T09:04:22.4495335Z ##[group]@richkitjs/extension-blockquote:build
+2026-12-02T09:04:22.4495681Z cache hit, replaying logs baca598510f4adfc
+2026-12-02T09:04:22.4495911Z 
+2026-12-02T09:04:22.4496431Z > @richkitjs/extension-blockquote@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-blockquote
+2026-12-02T09:04:22.4497022Z > tsup
+2026-12-02T09:04:22.4497144Z 
+2026-12-02T09:04:22.4497370Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4497797Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4498166Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4499851Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-blockquote/tsup.config.ts
+2026-12-02T09:04:22.4500647Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4501022Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4501355Z [34mESM[39m Build start
+2026-12-02T09:04:22.4501635Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4502031Z [32mESM[39m [1mdist/index.js     [22m[32m533.00 B[39m
+2026-12-02T09:04:22.4502547Z [32mESM[39m [1mdist/index.js.map [22m[32m928.00 B[39m
+2026-12-02T09:04:22.4502981Z [32mESM[39m ⚡️ Build success in 37ms
+2026-12-02T09:04:22.4503448Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.4503935Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m968.00 B[39m
+2026-12-02T09:04:22.4504343Z [32mCJS[39m ⚡️ Build success in 37ms
+2026-12-02T09:04:22.4504662Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4504997Z [32mDTS[39m ⚡️ Build success in 2754ms
+2026-12-02T09:04:22.4505442Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m122.00 B[39m
+2026-12-02T09:04:22.4505887Z [32mDTS[39m [1mdist/index.d.cts [22m[32m122.00 B[39m
+2026-12-02T09:04:22.4506381Z ##[endgroup]
+2026-12-02T09:04:22.4506860Z ##[group]@richkitjs/extension-bold:build
+2026-12-02T09:04:22.4507231Z cache hit, replaying logs 3e23c60f371dc1fb
+2026-12-02T09:04:22.4507446Z 
+2026-12-02T09:04:22.4507864Z > @richkitjs/extension-bold@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-bold
+2026-12-02T09:04:22.4508395Z > tsup
+2026-12-02T09:04:22.4508500Z 
+2026-12-02T09:04:22.4508701Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4509092Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4510019Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4510804Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-bold/tsup.config.ts
+2026-12-02T09:04:22.4511339Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4511674Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4511969Z [34mESM[39m Build start
+2026-12-02T09:04:22.4512254Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4512637Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.64 KB[39m
+2026-12-02T09:04:22.4513080Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.18 KB[39m
+2026-12-02T09:04:22.4513486Z [32mCJS[39m ⚡️ Build success in 41ms
+2026-12-02T09:04:22.4513936Z [32mESM[39m [1mdist/index.js     [22m[32m620.00 B[39m
+2026-12-02T09:04:22.4514601Z [32mESM[39m [1mdist/index.js.map [22m[32m1.14 KB[39m
+2026-12-02T09:04:22.4514967Z [32mESM[39m ⚡️ Build success in 41ms
+2026-12-02T09:04:22.4515262Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4515573Z [32mDTS[39m ⚡️ Build success in 2745ms
+2026-12-02T09:04:22.4515994Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m110.00 B[39m
+2026-12-02T09:04:22.4516470Z [32mDTS[39m [1mdist/index.d.cts [22m[32m110.00 B[39m
+2026-12-02T09:04:22.4516988Z ##[endgroup]
+2026-12-02T09:04:22.4517377Z ##[group]@richkitjs/extension-case-change:build
+2026-12-02T09:04:22.4517748Z cache hit, replaying logs cffdbe715ddf614f
+2026-12-02T09:04:22.4517954Z 
+2026-12-02T09:04:22.4538989Z > @richkitjs/extension-case-change@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-case-change
+2026-12-02T09:04:22.4539612Z > tsup
+2026-12-02T09:04:22.4539912Z 
+2026-12-02T09:04:22.4540231Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4540880Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4541265Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4541966Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-case-change/tsup.config.ts
+2026-12-02T09:04:22.4542562Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4542927Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4543255Z [34mESM[39m Build start
+2026-12-02T09:04:22.4543545Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4543956Z [32mESM[39m [1mdist/index.js     [22m[32m1.47 KB[39m
+2026-12-02T09:04:22.4544436Z [32mESM[39m [1mdist/index.js.map [22m[32m2.87 KB[39m
+2026-12-02T09:04:22.4544864Z [32mESM[39m ⚡️ Build success in 37ms
+2026-12-02T09:04:22.4545311Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.47 KB[39m
+2026-12-02T09:04:22.4545802Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m2.91 KB[39m
+2026-12-02T09:04:22.4546233Z [32mCJS[39m ⚡️ Build success in 42ms
+2026-12-02T09:04:22.4546646Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4547010Z [32mDTS[39m ⚡️ Build success in 3437ms
+2026-12-02T09:04:22.4547454Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m216.00 B[39m
+2026-12-02T09:04:22.4547953Z [32mDTS[39m [1mdist/index.d.cts [22m[32m216.00 B[39m
+2026-12-02T09:04:22.4548478Z ##[endgroup]
+2026-12-02T09:04:22.4548897Z ##[group]@richkitjs/extension-bullet-list:build
+2026-12-02T09:04:22.4549290Z cache hit, replaying logs 2d65a2719650df1b
+2026-12-02T09:04:22.4549507Z 
+2026-12-02T09:04:22.4549979Z > @richkitjs/extension-bullet-list@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-bullet-list
+2026-12-02T09:04:22.4550677Z > tsup
+2026-12-02T09:04:22.4550793Z 
+2026-12-02T09:04:22.4550990Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4551350Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4551664Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4552277Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-bullet-list/tsup.config.ts
+2026-12-02T09:04:22.4552865Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4553204Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4553545Z [34mESM[39m Build start
+2026-12-02T09:04:22.4553810Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4554169Z [32mESM[39m [1mdist/index.js     [22m[32m1.87 KB[39m
+2026-12-02T09:04:22.4554627Z [32mESM[39m [1mdist/index.js.map [22m[32m3.89 KB[39m
+2026-12-02T09:04:22.4555018Z [32mESM[39m ⚡️ Build success in 34ms
+2026-12-02T09:04:22.4555459Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.96 KB[39m
+2026-12-02T09:04:22.4555942Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m3.93 KB[39m
+2026-12-02T09:04:22.4556367Z [32mCJS[39m ⚡️ Build success in 38ms
+2026-12-02T09:04:22.4556671Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4556986Z [32mDTS[39m ⚡️ Build success in 3247ms
+2026-12-02T09:04:22.4557391Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m297.00 B[39m
+2026-12-02T09:04:22.4557875Z [32mDTS[39m [1mdist/index.d.cts [22m[32m297.00 B[39m
+2026-12-02T09:04:22.4558373Z ##[endgroup]
+2026-12-02T09:04:22.4558947Z ##[group]@richkitjs/extension-code:build
+2026-12-02T09:04:22.4559316Z cache hit, replaying logs 89affc0118745014
+2026-12-02T09:04:22.4559526Z 
+2026-12-02T09:04:22.4559918Z > @richkitjs/extension-code@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-code
+2026-12-02T09:04:22.4591605Z > tsup
+2026-12-02T09:04:22.4591768Z 
+2026-12-02T09:04:22.4592082Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4592494Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4592857Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4593525Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-code/tsup.config.ts
+2026-12-02T09:04:22.4594098Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4594449Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4594770Z [34mESM[39m Build start
+2026-12-02T09:04:22.4595314Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4595722Z [32mESM[39m [1mdist/index.js     [22m[32m427.00 B[39m
+2026-12-02T09:04:22.4596256Z [32mESM[39m [1mdist/index.js.map [22m[32m794.00 B[39m
+2026-12-02T09:04:22.4596719Z [32mESM[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.4597206Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.45 KB[39m
+2026-12-02T09:04:22.4597733Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m832.00 B[39m
+2026-12-02T09:04:22.4598172Z [32mCJS[39m ⚡️ Build success in 62ms
+2026-12-02T09:04:22.4598508Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4598844Z [32mDTS[39m ⚡️ Build success in 2819ms
+2026-12-02T09:04:22.4599270Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m110.00 B[39m
+2026-12-02T09:04:22.4599750Z [32mDTS[39m [1mdist/index.d.cts [22m[32m110.00 B[39m
+2026-12-02T09:04:22.4600265Z ##[endgroup]
+2026-12-02T09:04:22.4601000Z ##[group]@richkitjs/extension-code-block:build
+2026-12-02T09:04:22.4601398Z cache hit, replaying logs c25d0be2f48921d8
+2026-12-02T09:04:22.4601629Z 
+2026-12-02T09:04:22.4602041Z > @richkitjs/extension-code-block@0.3.1 build /home/runner/work/richkit/richkit/packages/extension-code-block
+2026-12-02T09:04:22.4602532Z > tsup
+2026-12-02T09:04:22.4602643Z 
+2026-12-02T09:04:22.4602859Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4603227Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4603546Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4604184Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-code-block/tsup.config.ts
+2026-12-02T09:04:22.4604759Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4605114Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4605443Z [34mESM[39m Build start
+2026-12-02T09:04:22.4605740Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4606138Z [32mCJS[39m [1mdist/index.cjs     [22m[32m14.36 KB[39m
+2026-12-02T09:04:22.4606603Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m23.50 KB[39m
+2026-12-02T09:04:22.4607018Z [32mCJS[39m ⚡️ Build success in 93ms
+2026-12-02T09:04:22.4607468Z [32mESM[39m [1mdist/index.js     [22m[32m11.62 KB[39m
+2026-12-02T09:04:22.4607941Z [32mESM[39m [1mdist/index.js.map [22m[32m23.23 KB[39m
+2026-12-02T09:04:22.4608345Z [32mESM[39m ⚡️ Build success in 93ms
+2026-12-02T09:04:22.4608674Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4608990Z [32mDTS[39m ⚡️ Build success in 3860ms
+2026-12-02T09:04:22.4609380Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m2.15 KB[39m
+2026-12-02T09:04:22.4609816Z [32mDTS[39m [1mdist/index.d.cts [22m[32m2.15 KB[39m
+2026-12-02T09:04:22.4696554Z ##[endgroup]
+2026-12-02T09:04:22.4697222Z ##[group]@richkitjs/extension-embed:build
+2026-12-02T09:04:22.4697654Z cache hit, replaying logs 6e69ca1e4da5c35a
+2026-12-02T09:04:22.4697877Z 
+2026-12-02T09:04:22.4698269Z > @richkitjs/extension-embed@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-embed
+2026-12-02T09:04:22.4698703Z > tsup
+2026-12-02T09:04:22.4698819Z 
+2026-12-02T09:04:22.4699136Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4699519Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4700076Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4781397Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-embed/tsup.config.ts
+2026-12-02T09:04:22.4782126Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4782499Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4782833Z [34mESM[39m Build start
+2026-12-02T09:04:22.4783129Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4783533Z [32mESM[39m [1mdist/index.js     [22m[32m10.32 KB[39m
+2026-12-02T09:04:22.4784018Z [32mESM[39m [1mdist/index.js.map [22m[32m19.88 KB[39m
+2026-12-02T09:04:22.4784445Z [32mESM[39m ⚡️ Build success in 88ms
+2026-12-02T09:04:22.4784896Z [32mCJS[39m [1mdist/index.cjs     [22m[32m11.38 KB[39m
+2026-12-02T09:04:22.4785375Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m19.91 KB[39m
+2026-12-02T09:04:22.4785798Z [32mCJS[39m ⚡️ Build success in 105ms
+2026-12-02T09:04:22.4786375Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4786876Z [32mDTS[39m ⚡️ Build success in 3097ms
+2026-12-02T09:04:22.4787339Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m667.00 B[39m
+2026-12-02T09:04:22.4787815Z [32mDTS[39m [1mdist/index.d.cts [22m[32m667.00 B[39m
+2026-12-02T09:04:22.4788330Z ##[endgroup]
+2026-12-02T09:04:22.4788714Z ##[group]@richkitjs/extension-heading:build
+2026-12-02T09:04:22.4789072Z cache hit, replaying logs c4e76ee626a3b4a7
+2026-12-02T09:04:22.4789276Z 
+2026-12-02T09:04:22.4789678Z > @richkitjs/extension-heading@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-heading
+2026-12-02T09:04:22.4790146Z > tsup
+2026-12-02T09:04:22.4790261Z 
+2026-12-02T09:04:22.4790804Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4791202Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4791536Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4792156Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-heading/tsup.config.ts
+2026-12-02T09:04:22.4792699Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4793050Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4793366Z [34mESM[39m Build start
+2026-12-02T09:04:22.4793661Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4794060Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.36 KB[39m
+2026-12-02T09:04:22.4794540Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m2.86 KB[39m
+2026-12-02T09:04:22.4794940Z [32mCJS[39m ⚡️ Build success in 69ms
+2026-12-02T09:04:22.4795340Z [32mESM[39m [1mdist/index.js     [22m[32m1.36 KB[39m
+2026-12-02T09:04:22.4795783Z [32mESM[39m [1mdist/index.js.map [22m[32m2.83 KB[39m
+2026-12-02T09:04:22.4796178Z [32mESM[39m ⚡️ Build success in 69ms
+2026-12-02T09:04:22.4796485Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4796818Z [32mDTS[39m ⚡️ Build success in 2887ms
+2026-12-02T09:04:22.4797238Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m211.00 B[39m
+2026-12-02T09:04:22.4797670Z [32mDTS[39m [1mdist/index.d.cts [22m[32m211.00 B[39m
+2026-12-02T09:04:22.4798108Z ##[endgroup]
+2026-12-02T09:04:22.4798470Z ##[group]@richkitjs/extension-horizontal-rule:build
+2026-12-02T09:04:22.4798867Z cache hit, replaying logs acd3f52a5390672c
+2026-12-02T09:04:22.4799080Z 
+2026-12-02T09:04:22.4799611Z > @richkitjs/extension-horizontal-rule@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-horizontal-rule
+2026-12-02T09:04:22.4800178Z > tsup
+2026-12-02T09:04:22.4800293Z 
+2026-12-02T09:04:22.4800715Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4801120Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4801469Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4802155Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-horizontal-rule/tsup.config.ts
+2026-12-02T09:04:22.4802741Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4803082Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4803418Z [34mESM[39m Build start
+2026-12-02T09:04:22.4803726Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4804126Z [32mESM[39m [1mdist/index.js     [22m[32m591.00 B[39m
+2026-12-02T09:04:22.4804785Z [32mESM[39m [1mdist/index.js.map [22m[32m1.07 KB[39m
+2026-12-02T09:04:22.4805199Z [32mESM[39m ⚡️ Build success in 39ms
+2026-12-02T09:04:22.4805626Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.59 KB[39m
+2026-12-02T09:04:22.4806107Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.11 KB[39m
+2026-12-02T09:04:22.4806513Z [32mCJS[39m ⚡️ Build success in 40ms
+2026-12-02T09:04:22.4806840Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4807185Z [32mDTS[39m ⚡️ Build success in 2788ms
+2026-12-02T09:04:22.4807627Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m130.00 B[39m
+2026-12-02T09:04:22.4808099Z [32mDTS[39m [1mdist/index.d.cts [22m[32m130.00 B[39m
+2026-12-02T09:04:22.4808611Z ##[endgroup]
+2026-12-02T09:04:22.4809013Z ##[group]@richkitjs/extension-highlight:build
+2026-12-02T09:04:22.4809406Z cache hit, replaying logs 9d041fd249f9366c
+2026-12-02T09:04:22.4809745Z 
+2026-12-02T09:04:22.4810179Z > @richkitjs/extension-highlight@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-highlight
+2026-12-02T09:04:22.4901246Z > tsup
+2026-12-02T09:04:22.4901413Z 
+2026-12-02T09:04:22.4901745Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4902210Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4902597Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4903379Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-highlight/tsup.config.ts
+2026-12-02T09:04:22.4904025Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4904403Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4904754Z [34mESM[39m Build start
+2026-12-02T09:04:22.4905062Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4905498Z [32mESM[39m [1mdist/index.js     [22m[32m2.13 KB[39m
+2026-12-02T09:04:22.4906037Z [32mESM[39m [1mdist/index.js.map [22m[32m4.58 KB[39m
+2026-12-02T09:04:22.4906600Z [32mESM[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.4907112Z [32mCJS[39m [1mdist/index.cjs     [22m[32m3.18 KB[39m
+2026-12-02T09:04:22.4907662Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m4.61 KB[39m
+2026-12-02T09:04:22.4908121Z [32mCJS[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.4908472Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4908848Z [32mDTS[39m ⚡️ Build success in 2785ms
+2026-12-02T09:04:22.4909328Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.4909848Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.4910603Z ##[endgroup]
+2026-12-02T09:04:22.4911038Z ##[group]@richkitjs/extension-image:build
+2026-12-02T09:04:22.4911441Z cache hit, replaying logs 02790eb2761fe91a
+2026-12-02T09:04:22.4911672Z 
+2026-12-02T09:04:22.4912136Z > @richkitjs/extension-image@0.3.0 build /home/runner/work/richkit/richkit/packages/extension-image
+2026-12-02T09:04:22.4912670Z > tsup
+2026-12-02T09:04:22.4912788Z 
+2026-12-02T09:04:22.4913025Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4913453Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4913825Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4914546Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-image/tsup.config.ts
+2026-12-02T09:04:22.4915165Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4915530Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4915874Z [34mESM[39m Build start
+2026-12-02T09:04:22.4916175Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4916607Z [32mESM[39m [1mdist/index.js     [22m[32m11.26 KB[39m
+2026-12-02T09:04:22.4917153Z [32mESM[39m [1mdist/index.js.map [22m[32m22.74 KB[39m
+2026-12-02T09:04:22.4917607Z [32mESM[39m ⚡️ Build success in 55ms
+2026-12-02T09:04:22.4918084Z [32mCJS[39m [1mdist/index.cjs     [22m[32m12.35 KB[39m
+2026-12-02T09:04:22.4918658Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m22.76 KB[39m
+2026-12-02T09:04:22.4919114Z [32mCJS[39m ⚡️ Build success in 55ms
+2026-12-02T09:04:22.4919459Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4919820Z [32mDTS[39m ⚡️ Build success in 4526ms
+2026-12-02T09:04:22.4920586Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m961.00 B[39m
+2026-12-02T09:04:22.4921077Z [32mDTS[39m [1mdist/index.d.cts [22m[32m961.00 B[39m
+2026-12-02T09:04:22.4921550Z ##[endgroup]
+2026-12-02T09:04:22.4921933Z ##[group]@richkitjs/extension-italic:build
+2026-12-02T09:04:22.4922285Z cache hit, replaying logs ab2520ea9e66a784
+2026-12-02T09:04:22.4922482Z 
+2026-12-02T09:04:22.4922869Z > @richkitjs/extension-italic@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-italic
+2026-12-02T09:04:22.4923319Z > tsup
+2026-12-02T09:04:22.4923440Z 
+2026-12-02T09:04:22.4923647Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.4924015Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.4924335Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.4924936Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-italic/tsup.config.ts
+2026-12-02T09:04:22.4925632Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.4925965Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.4926263Z [34mESM[39m Build start
+2026-12-02T09:04:22.4926517Z [34mCJS[39m Build start
+2026-12-02T09:04:22.4926869Z [32mESM[39m [1mdist/index.js     [22m[32m545.00 B[39m
+2026-12-02T09:04:22.4927303Z [32mESM[39m [1mdist/index.js.map [22m[32m1020.00 B[39m
+2026-12-02T09:04:22.4927697Z [32mESM[39m ⚡️ Build success in 41ms
+2026-12-02T09:04:22.4928099Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.57 KB[39m
+2026-12-02T09:04:22.4928546Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.03 KB[39m
+2026-12-02T09:04:22.4929009Z [32mCJS[39m ⚡️ Build success in 44ms
+2026-12-02T09:04:22.4929337Z [34mDTS[39m Build start
+2026-12-02T09:04:22.4929695Z [32mDTS[39m ⚡️ Build success in 3276ms
+2026-12-02T09:04:22.4930149Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m114.00 B[39m
+2026-12-02T09:04:22.5021199Z [32mDTS[39m [1mdist/index.d.cts [22m[32m114.00 B[39m
+2026-12-02T09:04:22.5021798Z ##[endgroup]
+2026-12-02T09:04:22.5022203Z ##[group]@richkitjs/extension-line-height:build
+2026-12-02T09:04:22.5022617Z cache hit, replaying logs d1e0c53d8bfac241
+2026-12-02T09:04:22.5022832Z 
+2026-12-02T09:04:22.5023330Z > @richkitjs/extension-line-height@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-line-height
+2026-12-02T09:04:22.5023879Z > tsup
+2026-12-02T09:04:22.5023990Z 
+2026-12-02T09:04:22.5024212Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5024613Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5024954Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5025670Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-line-height/tsup.config.ts
+2026-12-02T09:04:22.5026283Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5026728Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5027070Z [34mESM[39m Build start
+2026-12-02T09:04:22.5027363Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5027775Z [32mESM[39m [1mdist/index.js     [22m[32m879.00 B[39m
+2026-12-02T09:04:22.5028277Z [32mESM[39m [1mdist/index.js.map [22m[32m1.73 KB[39m
+2026-12-02T09:04:22.5028718Z [32mESM[39m ⚡️ Build success in 25ms
+2026-12-02T09:04:22.5029161Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.86 KB[39m
+2026-12-02T09:04:22.5029653Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.77 KB[39m
+2026-12-02T09:04:22.5030067Z [32mCJS[39m ⚡️ Build success in 25ms
+2026-12-02T09:04:22.5030526Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5030877Z [32mDTS[39m ⚡️ Build success in 2929ms
+2026-12-02T09:04:22.5031355Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m235.00 B[39m
+2026-12-02T09:04:22.5031862Z [32mDTS[39m [1mdist/index.d.cts [22m[32m235.00 B[39m
+2026-12-02T09:04:22.5032375Z ##[endgroup]
+2026-12-02T09:04:22.5032774Z ##[group]@richkitjs/extension-link:build
+2026-12-02T09:04:22.5033140Z cache hit, replaying logs bd7a27ef9fb66f5d
+2026-12-02T09:04:22.5033356Z 
+2026-12-02T09:04:22.5033790Z > @richkitjs/extension-link@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-link
+2026-12-02T09:04:22.5034535Z > tsup
+2026-12-02T09:04:22.5034648Z 
+2026-12-02T09:04:22.5034863Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5035248Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5035593Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5036286Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-link/tsup.config.ts
+2026-12-02T09:04:22.5036879Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5037216Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5037546Z [34mESM[39m Build start
+2026-12-02T09:04:22.5037840Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5038250Z [32mESM[39m [1mdist/index.js     [22m[32m2.48 KB[39m
+2026-12-02T09:04:22.5038715Z [32mESM[39m [1mdist/index.js.map [22m[32m4.95 KB[39m
+2026-12-02T09:04:22.5039102Z [32mESM[39m ⚡️ Build success in 60ms
+2026-12-02T09:04:22.5039660Z [32mCJS[39m [1mdist/index.cjs     [22m[32m3.58 KB[39m
+2026-12-02T09:04:22.5040159Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m4.98 KB[39m
+2026-12-02T09:04:22.5131225Z [32mCJS[39m ⚡️ Build success in 79ms
+2026-12-02T09:04:22.5131613Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5131951Z [32mDTS[39m ⚡️ Build success in 3360ms
+2026-12-02T09:04:22.5132402Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m504.00 B[39m
+2026-12-02T09:04:22.5132878Z [32mDTS[39m [1mdist/index.d.cts [22m[32m504.00 B[39m
+2026-12-02T09:04:22.5133382Z ##[endgroup]
+2026-12-02T09:04:22.5133803Z ##[group]@richkitjs/extension-markdown-shortcuts:build
+2026-12-02T09:04:22.5134202Z cache hit, replaying logs de57661106ca7266
+2026-12-02T09:04:22.5134413Z 
+2026-12-02T09:04:22.5134938Z > @richkitjs/extension-markdown-shortcuts@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-markdown-shortcuts
+2026-12-02T09:04:22.5135516Z > tsup
+2026-12-02T09:04:22.5135633Z 
+2026-12-02T09:04:22.5135835Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5136247Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5136587Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5137343Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-markdown-shortcuts/tsup.config.ts
+2026-12-02T09:04:22.5137938Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5138268Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5138585Z [34mESM[39m Build start
+2026-12-02T09:04:22.5138870Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5139259Z [32mCJS[39m [1mdist/index.cjs     [22m[32m6.37 KB[39m
+2026-12-02T09:04:22.5139723Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m9.66 KB[39m
+2026-12-02T09:04:22.5140135Z [32mCJS[39m ⚡️ Build success in 42ms
+2026-12-02T09:04:22.5140775Z [32mESM[39m [1mdist/index.js     [22m[32m5.04 KB[39m
+2026-12-02T09:04:22.5141247Z [32mESM[39m [1mdist/index.js.map [22m[32m9.64 KB[39m
+2026-12-02T09:04:22.5141664Z [32mESM[39m ⚡️ Build success in 42ms
+2026-12-02T09:04:22.5141991Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5142321Z [32mDTS[39m ⚡️ Build success in 3639ms
+2026-12-02T09:04:22.5142775Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m146.00 B[39m
+2026-12-02T09:04:22.5143227Z [32mDTS[39m [1mdist/index.d.cts [22m[32m146.00 B[39m
+2026-12-02T09:04:22.5143707Z ##[endgroup]
+2026-12-02T09:04:22.5144109Z ##[group]@richkitjs/extension-ordered-list:build
+2026-12-02T09:04:22.5144485Z cache hit, replaying logs 13687bb204c0f19b
+2026-12-02T09:04:22.5144686Z 
+2026-12-02T09:04:22.5145142Z > @richkitjs/extension-ordered-list@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-ordered-list
+2026-12-02T09:04:22.5145664Z > tsup
+2026-12-02T09:04:22.5145773Z 
+2026-12-02T09:04:22.5145969Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5146355Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5146799Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5147497Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-ordered-list/tsup.config.ts
+2026-12-02T09:04:22.5148081Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5148616Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5148940Z [34mESM[39m Build start
+2026-12-02T09:04:22.5149223Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5149614Z [32mCJS[39m [1mdist/index.cjs     [22m[32m3.28 KB[39m
+2026-12-02T09:04:22.5150092Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m4.54 KB[39m
+2026-12-02T09:04:22.5150680Z [32mCJS[39m ⚡️ Build success in 50ms
+2026-12-02T09:04:22.5151090Z [32mESM[39m [1mdist/index.js     [22m[32m2.19 KB[39m
+2026-12-02T09:04:22.5151500Z [32mESM[39m [1mdist/index.js.map [22m[32m4.50 KB[39m
+2026-12-02T09:04:22.5151886Z [32mESM[39m ⚡️ Build success in 53ms
+2026-12-02T09:04:22.5152195Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5152520Z [32mDTS[39m ⚡️ Build success in 3215ms
+2026-12-02T09:04:22.5152964Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m371.00 B[39m
+2026-12-02T09:04:22.5153549Z [32mDTS[39m [1mdist/index.d.cts [22m[32m371.00 B[39m
+2026-12-02T09:04:22.5154014Z ##[endgroup]
+2026-12-02T09:04:22.5154422Z ##[group]@richkitjs/extension-page-break:build
+2026-12-02T09:04:22.5154807Z cache hit, replaying logs d8876b97947339a1
+2026-12-02T09:04:22.5155004Z 
+2026-12-02T09:04:22.5155470Z > @richkitjs/extension-page-break@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-page-break
+2026-12-02T09:04:22.5155985Z > tsup
+2026-12-02T09:04:22.5156094Z 
+2026-12-02T09:04:22.5156311Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5156716Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5157035Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5157706Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-page-break/tsup.config.ts
+2026-12-02T09:04:22.5158255Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5158583Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5158878Z [34mESM[39m Build start
+2026-12-02T09:04:22.5159142Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5159524Z [32mESM[39m [1mdist/index.js     [22m[32m931.00 B[39m
+2026-12-02T09:04:22.5159984Z [32mESM[39m [1mdist/index.js.map [22m[32m1.70 KB[39m
+2026-12-02T09:04:22.5250810Z [32mESM[39m ⚡️ Build success in 34ms
+2026-12-02T09:04:22.5251459Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.91 KB[39m
+2026-12-02T09:04:22.5251952Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.74 KB[39m
+2026-12-02T09:04:22.5252374Z [32mCJS[39m ⚡️ Build success in 34ms
+2026-12-02T09:04:22.5252701Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5253039Z [32mDTS[39m ⚡️ Build success in 2345ms
+2026-12-02T09:04:22.5253474Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5253929Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5254432Z ##[endgroup]
+2026-12-02T09:04:22.5254845Z ##[group]@richkitjs/extension-paragraph:build
+2026-12-02T09:04:22.5255223Z cache hit, replaying logs 39e90ea16200cd9c
+2026-12-02T09:04:22.5255451Z 
+2026-12-02T09:04:22.5255889Z > @richkitjs/extension-paragraph@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-paragraph
+2026-12-02T09:04:22.5256409Z > tsup
+2026-12-02T09:04:22.5256524Z 
+2026-12-02T09:04:22.5256730Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5257116Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5257457Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5258103Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-paragraph/tsup.config.ts
+2026-12-02T09:04:22.5258673Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5259008Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5259321Z [34mESM[39m Build start
+2026-12-02T09:04:22.5259594Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5259995Z [32mESM[39m [1mdist/index.js     [22m[32m1022.00 B[39m
+2026-12-02T09:04:22.5260659Z [32mESM[39m [1mdist/index.js.map [22m[32m1.85 KB[39m
+2026-12-02T09:04:22.5261087Z [32mESM[39m ⚡️ Build success in 32ms
+2026-12-02T09:04:22.5261514Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.02 KB[39m
+2026-12-02T09:04:22.5261980Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.89 KB[39m
+2026-12-02T09:04:22.5262594Z [32mCJS[39m ⚡️ Build success in 50ms
+2026-12-02T09:04:22.5262902Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5263222Z [32mDTS[39m ⚡️ Build success in 3387ms
+2026-12-02T09:04:22.5263649Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5264101Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5264571Z ##[endgroup]
+2026-12-02T09:04:22.5264955Z ##[group]@richkitjs/extension-strike:build
+2026-12-02T09:04:22.5265302Z cache hit, replaying logs f23677ad1588859c
+2026-12-02T09:04:22.5265497Z 
+2026-12-02T09:04:22.5265884Z > @richkitjs/extension-strike@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-strike
+2026-12-02T09:04:22.5266358Z > tsup
+2026-12-02T09:04:22.5266548Z 
+2026-12-02T09:04:22.5266779Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5267257Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5267589Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5268229Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-strike/tsup.config.ts
+2026-12-02T09:04:22.5268785Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5269120Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5269434Z [34mESM[39m Build start
+2026-12-02T09:04:22.5269711Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5270095Z [32mESM[39m [1mdist/index.js     [22m[32m528.00 B[39m
+2026-12-02T09:04:22.5270735Z [32mESM[39m [1mdist/index.js.map [22m[32m971.00 B[39m
+2026-12-02T09:04:22.5271147Z [32mESM[39m ⚡️ Build success in 40ms
+2026-12-02T09:04:22.5271558Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.55 KB[39m
+2026-12-02T09:04:22.5272025Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1011.00 B[39m
+2026-12-02T09:04:22.5272428Z [32mCJS[39m ⚡️ Build success in 41ms
+2026-12-02T09:04:22.5272753Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5273078Z [32mDTS[39m ⚡️ Build success in 2845ms
+2026-12-02T09:04:22.5273512Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m114.00 B[39m
+2026-12-02T09:04:22.5273957Z [32mDTS[39m [1mdist/index.d.cts [22m[32m114.00 B[39m
+2026-12-02T09:04:22.5274434Z ##[endgroup]
+2026-12-02T09:04:22.5274827Z ##[group]@richkitjs/extension-subscript:build
+2026-12-02T09:04:22.5275193Z cache hit, replaying logs 5b89ae8e074cc829
+2026-12-02T09:04:22.5275390Z 
+2026-12-02T09:04:22.5275774Z > @richkitjs/extension-subscript@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-subscript
+2026-12-02T09:04:22.5276258Z > tsup
+2026-12-02T09:04:22.5276374Z 
+2026-12-02T09:04:22.5276584Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5276959Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5277294Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5277918Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-subscript/tsup.config.ts
+2026-12-02T09:04:22.5278452Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5278755Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5279049Z [34mESM[39m Build start
+2026-12-02T09:04:22.5279313Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5279708Z [32mESM[39m [1mdist/index.js     [22m[32m479.00 B[39m
+2026-12-02T09:04:22.5280173Z [32mESM[39m [1mdist/index.js.map [22m[32m854.00 B[39m
+2026-12-02T09:04:22.5371267Z [32mESM[39m ⚡️ Build success in 31ms
+2026-12-02T09:04:22.5371745Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.49 KB[39m
+2026-12-02T09:04:22.5372227Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m891.00 B[39m
+2026-12-02T09:04:22.5372638Z [32mCJS[39m ⚡️ Build success in 32ms
+2026-12-02T09:04:22.5372951Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5373288Z [32mDTS[39m ⚡️ Build success in 2335ms
+2026-12-02T09:04:22.5373718Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5374180Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5374677Z ##[endgroup]
+2026-12-02T09:04:22.5375069Z ##[group]@richkitjs/extension-superscript:build
+2026-12-02T09:04:22.5375659Z cache hit, replaying logs beabba2576e249aa
+2026-12-02T09:04:22.5375866Z 
+2026-12-02T09:04:22.5376319Z > @richkitjs/extension-superscript@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-superscript
+2026-12-02T09:04:22.5376841Z > tsup
+2026-12-02T09:04:22.5376950Z 
+2026-12-02T09:04:22.5377154Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5377554Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5377892Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5378557Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-superscript/tsup.config.ts
+2026-12-02T09:04:22.5379109Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5379428Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5379737Z [34mESM[39m Build start
+2026-12-02T09:04:22.5380079Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5380626Z [32mESM[39m [1mdist/index.js     [22m[32m493.00 B[39m
+2026-12-02T09:04:22.5381122Z [32mESM[39m [1mdist/index.js.map [22m[32m866.00 B[39m
+2026-12-02T09:04:22.5381536Z [32mESM[39m ⚡️ Build success in 49ms
+2026-12-02T09:04:22.5381960Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.51 KB[39m
+2026-12-02T09:04:22.5382423Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m903.00 B[39m
+2026-12-02T09:04:22.5382820Z [32mCJS[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.5383127Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5383442Z [32mDTS[39m ⚡️ Build success in 2606ms
+2026-12-02T09:04:22.5383871Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m124.00 B[39m
+2026-12-02T09:04:22.5384320Z [32mDTS[39m [1mdist/index.d.cts [22m[32m124.00 B[39m
+2026-12-02T09:04:22.5384780Z ##[endgroup]
+2026-12-02T09:04:22.5385161Z ##[group]@richkitjs/extension-table:build
+2026-12-02T09:04:22.5385503Z cache hit, replaying logs 16a70194e175fa09
+2026-12-02T09:04:22.5385701Z 
+2026-12-02T09:04:22.5386080Z > @richkitjs/extension-table@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-table
+2026-12-02T09:04:22.5386678Z > tsup
+2026-12-02T09:04:22.5386795Z 
+2026-12-02T09:04:22.5387000Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5387381Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5387709Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5388321Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-table/tsup.config.ts
+2026-12-02T09:04:22.5388856Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5389180Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5389480Z [34mESM[39m Build start
+2026-12-02T09:04:22.5389742Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5390128Z [32mESM[39m [1mdist/index.js     [22m[32m20.50 KB[39m
+2026-12-02T09:04:22.5390770Z [32mESM[39m [1mdist/index.js.map [22m[32m38.91 KB[39m
+2026-12-02T09:04:22.5391187Z [32mESM[39m ⚡️ Build success in 81ms
+2026-12-02T09:04:22.5391630Z [32mCJS[39m [1mdist/index.cjs     [22m[32m22.07 KB[39m
+2026-12-02T09:04:22.5392107Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m38.25 KB[39m
+2026-12-02T09:04:22.5392516Z [32mCJS[39m ⚡️ Build success in 84ms
+2026-12-02T09:04:22.5392823Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5393144Z [32mDTS[39m ⚡️ Build success in 4233ms
+2026-12-02T09:04:22.5393567Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m476.00 B[39m
+2026-12-02T09:04:22.5394031Z [32mDTS[39m [1mdist/index.d.cts [22m[32m476.00 B[39m
+2026-12-02T09:04:22.5394490Z ##[endgroup]
+2026-12-02T09:04:22.5394870Z ##[group]@richkitjs/extension-task-list:build
+2026-12-02T09:04:22.5395232Z cache hit, replaying logs 507c8d69920f9680
+2026-12-02T09:04:22.5395427Z 
+2026-12-02T09:04:22.5395847Z > @richkitjs/extension-task-list@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-task-list
+2026-12-02T09:04:22.5396337Z > tsup
+2026-12-02T09:04:22.5396443Z 
+2026-12-02T09:04:22.5396638Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5397015Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5397339Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5398125Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-task-list/tsup.config.ts
+2026-12-02T09:04:22.5398670Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5398995Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5399298Z [34mESM[39m Build start
+2026-12-02T09:04:22.5399570Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5399951Z [32mCJS[39m [1mdist/index.cjs     [22m[32m4.99 KB[39m
+2026-12-02T09:04:22.5480946Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m7.51 KB[39m
+2026-12-02T09:04:22.5481602Z [32mCJS[39m ⚡️ Build success in 60ms
+2026-12-02T09:04:22.5482061Z [32mESM[39m [1mdist/index.js     [22m[32m3.80 KB[39m
+2026-12-02T09:04:22.5482535Z [32mESM[39m [1mdist/index.js.map [22m[32m7.48 KB[39m
+2026-12-02T09:04:22.5482931Z [32mESM[39m ⚡️ Build success in 63ms
+2026-12-02T09:04:22.5483475Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5483801Z [32mDTS[39m ⚡️ Build success in 4004ms
+2026-12-02T09:04:22.5484209Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.05 KB[39m
+2026-12-02T09:04:22.5484661Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.05 KB[39m
+2026-12-02T09:04:22.5485136Z ##[endgroup]
+2026-12-02T09:04:22.5485520Z ##[group]@richkitjs/extension-text-align:build
+2026-12-02T09:04:22.5485886Z cache hit, replaying logs caf4d5a26158b852
+2026-12-02T09:04:22.5486087Z 
+2026-12-02T09:04:22.5486527Z > @richkitjs/extension-text-align@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-text-align
+2026-12-02T09:04:22.5487031Z > tsup
+2026-12-02T09:04:22.5487138Z 
+2026-12-02T09:04:22.5487335Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5487712Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5488041Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5488686Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-text-align/tsup.config.ts
+2026-12-02T09:04:22.5489258Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5489591Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5489902Z [34mESM[39m Build start
+2026-12-02T09:04:22.5490178Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5490773Z [32mESM[39m [1mdist/index.js     [22m[32m1.56 KB[39m
+2026-12-02T09:04:22.5491241Z [32mESM[39m [1mdist/index.js.map [22m[32m3.18 KB[39m
+2026-12-02T09:04:22.5491634Z [32mESM[39m ⚡️ Build success in 31ms
+2026-12-02T09:04:22.5492061Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.56 KB[39m
+2026-12-02T09:04:22.5492529Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m3.21 KB[39m
+2026-12-02T09:04:22.5492920Z [32mCJS[39m ⚡️ Build success in 35ms
+2026-12-02T09:04:22.5493216Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5493525Z [32mDTS[39m ⚡️ Build success in 2655ms
+2026-12-02T09:04:22.5493936Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m295.00 B[39m
+2026-12-02T09:04:22.5494378Z [32mDTS[39m [1mdist/index.d.cts [22m[32m295.00 B[39m
+2026-12-02T09:04:22.5494842Z ##[endgroup]
+2026-12-02T09:04:22.5495222Z ##[group]@richkitjs/extension-text-style:build
+2026-12-02T09:04:22.5495591Z cache hit, replaying logs 24499f36f29ba610
+2026-12-02T09:04:22.5495791Z 
+2026-12-02T09:04:22.5496209Z > @richkitjs/extension-text-style@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-text-style
+2026-12-02T09:04:22.5496701Z > tsup
+2026-12-02T09:04:22.5496806Z 
+2026-12-02T09:04:22.5497008Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5497385Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5497719Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5498362Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-text-style/tsup.config.ts
+2026-12-02T09:04:22.5498921Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5499254Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5499554Z [34mESM[39m Build start
+2026-12-02T09:04:22.5499818Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5500188Z [32mESM[39m [1mdist/index.js     [22m[32m2.71 KB[39m
+2026-12-02T09:04:22.5500864Z [32mESM[39m [1mdist/index.js.map [22m[32m5.28 KB[39m
+2026-12-02T09:04:22.5501424Z [32mESM[39m ⚡️ Build success in 43ms
+2026-12-02T09:04:22.5501847Z [32mCJS[39m [1mdist/index.cjs     [22m[32m3.72 KB[39m
+2026-12-02T09:04:22.5502304Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m5.32 KB[39m
+2026-12-02T09:04:22.5502699Z [32mCJS[39m ⚡️ Build success in 45ms
+2026-12-02T09:04:22.5503003Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5503325Z [32mDTS[39m ⚡️ Build success in 3251ms
+2026-12-02T09:04:22.5503739Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5504196Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5504644Z ##[endgroup]
+2026-12-02T09:04:22.5505130Z ##[group]@richkitjs/extension-underline:build
+2026-12-02T09:04:22.5505494Z cache hit, replaying logs 11752cb2881cf7c9
+2026-12-02T09:04:22.5505695Z 
+2026-12-02T09:04:22.5506204Z > @richkitjs/extension-underline@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-underline
+2026-12-02T09:04:22.5506819Z > tsup
+2026-12-02T09:04:22.5506930Z 
+2026-12-02T09:04:22.5507141Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5507512Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5507839Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5508483Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-underline/tsup.config.ts
+2026-12-02T09:04:22.5509033Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5509349Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5509642Z [34mESM[39m Build start
+2026-12-02T09:04:22.5509905Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5510285Z [32mESM[39m [1mdist/index.js     [22m[32m479.00 B[39m
+2026-12-02T09:04:22.5614437Z [32mESM[39m [1mdist/index.js.map [22m[32m849.00 B[39m
+2026-12-02T09:04:22.5614962Z [32mESM[39m ⚡️ Build success in 29ms
+2026-12-02T09:04:22.5615478Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.51 KB[39m
+2026-12-02T09:04:22.5616016Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m887.00 B[39m
+2026-12-02T09:04:22.5616460Z [32mCJS[39m ⚡️ Build success in 30ms
+2026-12-02T09:04:22.5616791Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5617110Z [32mDTS[39m ⚡️ Build success in 2826ms
+2026-12-02T09:04:22.5617497Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5617917Z [32mDTS[39m [1mdist/index.d.cts [22m[32m120.00 B[39m
+2026-12-02T09:04:22.5618355Z ##[endgroup]
+2026-12-02T09:04:22.5618736Z ##[group]@richkitjs/extension-bookmark:build
+2026-12-02T09:04:22.5619086Z cache hit, replaying logs a72e72d536e85662
+2026-12-02T09:04:22.5619270Z 
+2026-12-02T09:04:22.5619659Z > @richkitjs/extension-bookmark@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-bookmark
+2026-12-02T09:04:22.5620180Z > tsup
+2026-12-02T09:04:22.5620293Z 
+2026-12-02T09:04:22.5620714Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5621132Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5621469Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5622326Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-bookmark/tsup.config.ts
+2026-12-02T09:04:22.5622872Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5623215Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5623521Z [34mESM[39m Build start
+2026-12-02T09:04:22.5623788Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5624159Z [32mCJS[39m [1mdist/index.cjs     [22m[32m4.50 KB[39m
+2026-12-02T09:04:22.5624616Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m6.99 KB[39m
+2026-12-02T09:04:22.5624991Z [32mCJS[39m ⚡️ Build success in 45ms
+2026-12-02T09:04:22.5625420Z [32mESM[39m [1mdist/index.js     [22m[32m3.40 KB[39m
+2026-12-02T09:04:22.5625872Z [32mESM[39m [1mdist/index.js.map [22m[32m6.95 KB[39m
+2026-12-02T09:04:22.5626275Z [32mESM[39m ⚡️ Build success in 46ms
+2026-12-02T09:04:22.5626685Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5627032Z [32mDTS[39m ⚡️ Build success in 2914ms
+2026-12-02T09:04:22.5627445Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m671.00 B[39m
+2026-12-02T09:04:22.5628114Z [32mDTS[39m [1mdist/index.d.cts [22m[32m671.00 B[39m
+2026-12-02T09:04:22.5628612Z ##[endgroup]
+2026-12-02T09:04:22.5628992Z ##[group]@richkitjs/extension-callout:build
+2026-12-02T09:04:22.5629346Z cache hit, replaying logs 3d1d6fe148513fc0
+2026-12-02T09:04:22.5629545Z 
+2026-12-02T09:04:22.5629949Z > @richkitjs/extension-callout@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-callout
+2026-12-02T09:04:22.5630593Z > tsup
+2026-12-02T09:04:22.5630716Z 
+2026-12-02T09:04:22.5630920Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5631298Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5631620Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5632261Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-callout/tsup.config.ts
+2026-12-02T09:04:22.5632914Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5633250Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5633568Z [34mESM[39m Build start
+2026-12-02T09:04:22.5633840Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5634221Z [32mESM[39m [1mdist/index.js     [22m[32m6.00 KB[39m
+2026-12-02T09:04:22.5634689Z [32mESM[39m [1mdist/index.js.map [22m[32m11.95 KB[39m
+2026-12-02T09:04:22.5635100Z [32mESM[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.5635530Z [32mCJS[39m [1mdist/index.cjs     [22m[32m7.12 KB[39m
+2026-12-02T09:04:22.5636010Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m12.00 KB[39m
+2026-12-02T09:04:22.5636415Z [32mCJS[39m ⚡️ Build success in 52ms
+2026-12-02T09:04:22.5636717Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5637039Z [32mDTS[39m ⚡️ Build success in 3299ms
+2026-12-02T09:04:22.5637456Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.60 KB[39m
+2026-12-02T09:04:22.5637919Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.60 KB[39m
+2026-12-02T09:04:22.5638389Z ##[endgroup]
+2026-12-02T09:04:22.5638782Z ##[group]@richkitjs/extension-hard-break:build
+2026-12-02T09:04:22.5639158Z cache hit, replaying logs ca327bc0cfcaf72e
+2026-12-02T09:04:22.5639362Z 
+2026-12-02T09:04:22.5639801Z > @richkitjs/extension-hard-break@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-hard-break
+2026-12-02T09:04:22.5640306Z > tsup
+2026-12-02T09:04:22.5700845Z 
+2026-12-02T09:04:22.5701146Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5701538Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5701878Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5702524Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-hard-break/tsup.config.ts
+2026-12-02T09:04:22.5703067Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5703410Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5703728Z [34mESM[39m Build start
+2026-12-02T09:04:22.5704004Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5704421Z [32mCJS[39m [1mdist/index.cjs     [22m[32m1.73 KB[39m
+2026-12-02T09:04:22.5704907Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m1.72 KB[39m
+2026-12-02T09:04:22.5705334Z [32mCJS[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.5705775Z [32mESM[39m [1mdist/index.js     [22m[32m746.00 B[39m
+2026-12-02T09:04:22.5706252Z [32mESM[39m [1mdist/index.js.map [22m[32m1.68 KB[39m
+2026-12-02T09:04:22.5706796Z [32mESM[39m ⚡️ Build success in 75ms
+2026-12-02T09:04:22.5707120Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5707456Z [32mDTS[39m ⚡️ Build success in 2603ms
+2026-12-02T09:04:22.5707894Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m265.00 B[39m
+2026-12-02T09:04:22.5708376Z [32mDTS[39m [1mdist/index.d.cts [22m[32m265.00 B[39m
+2026-12-02T09:04:22.5708871Z ##[endgroup]
+2026-12-02T09:04:22.5709250Z ##[group]@richkitjs/extension-history:build
+2026-12-02T09:04:22.5709610Z cache hit, replaying logs 0d73b57096d483cf
+2026-12-02T09:04:22.5709820Z 
+2026-12-02T09:04:22.5710250Z > @richkitjs/extension-history@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-history
+2026-12-02T09:04:22.5711018Z > tsup
+2026-12-02T09:04:22.5711297Z 
+2026-12-02T09:04:22.5711515Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5711917Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5712261Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5712937Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-history/tsup.config.ts
+2026-12-02T09:04:22.5713497Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5713817Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5714153Z [34mESM[39m Build start
+2026-12-02T09:04:22.5714448Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5714870Z [32mESM[39m [1mdist/index.js     [22m[32m1.31 KB[39m
+2026-12-02T09:04:22.5715383Z [32mESM[39m [1mdist/index.js.map [22m[32m2.37 KB[39m
+2026-12-02T09:04:22.5715831Z [32mESM[39m ⚡️ Build success in 43ms
+2026-12-02T09:04:22.5716298Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.53 KB[39m
+2026-12-02T09:04:22.5716904Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m2.40 KB[39m
+2026-12-02T09:04:22.5717365Z [32mCJS[39m ⚡️ Build success in 43ms
+2026-12-02T09:04:22.5717724Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5718090Z [32mDTS[39m ⚡️ Build success in 2889ms
+2026-12-02T09:04:22.5718564Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m245.00 B[39m
+2026-12-02T09:04:22.5719091Z [32mDTS[39m [1mdist/index.d.cts [22m[32m245.00 B[39m
+2026-12-02T09:04:22.5719600Z ##[endgroup]
+2026-12-02T09:04:22.5720019Z ##[group]@richkitjs/extension-media:build
+2026-12-02T09:04:22.5720535Z cache hit, replaying logs 480c371884b0d2c1
+2026-12-02T09:04:22.5720774Z 
+2026-12-02T09:04:22.5721159Z > @richkitjs/extension-media@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-media
+2026-12-02T09:04:22.5721618Z > tsup
+2026-12-02T09:04:22.5721729Z 
+2026-12-02T09:04:22.5721926Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5722284Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5722600Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5723237Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-media/tsup.config.ts
+2026-12-02T09:04:22.5723809Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5724166Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5724504Z [34mESM[39m Build start
+2026-12-02T09:04:22.5724795Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5725202Z [32mESM[39m [1mdist/index.js     [22m[32m3.07 KB[39m
+2026-12-02T09:04:22.5725702Z [32mESM[39m [1mdist/index.js.map [22m[32m6.33 KB[39m
+2026-12-02T09:04:22.5726133Z [32mESM[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.5726564Z [32mCJS[39m [1mdist/index.cjs     [22m[32m4.16 KB[39m
+2026-12-02T09:04:22.5727051Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m6.38 KB[39m
+2026-12-02T09:04:22.5727480Z [32mCJS[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.5727804Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5728161Z [32mDTS[39m ⚡️ Build success in 2780ms
+2026-12-02T09:04:22.5728610Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m684.00 B[39m
+2026-12-02T09:04:22.5729112Z [32mDTS[39m [1mdist/index.d.cts [22m[32m684.00 B[39m
+2026-12-02T09:04:22.5729606Z ##[endgroup]
+2026-12-02T09:04:22.5730013Z ##[group]@richkitjs/extension-toggle:build
+2026-12-02T09:04:22.5790698Z cache hit, replaying logs 04ccff541ffbdacf
+2026-12-02T09:04:22.5791047Z 
+2026-12-02T09:04:22.5791474Z > @richkitjs/extension-toggle@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-toggle
+2026-12-02T09:04:22.5791947Z > tsup
+2026-12-02T09:04:22.5792068Z 
+2026-12-02T09:04:22.5792369Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5792788Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5793141Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5793797Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-toggle/tsup.config.ts
+2026-12-02T09:04:22.5794361Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5794717Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5795037Z [34mESM[39m Build start
+2026-12-02T09:04:22.5795518Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5795919Z [32mESM[39m [1mdist/index.js     [22m[32m4.31 KB[39m
+2026-12-02T09:04:22.5796382Z [32mESM[39m [1mdist/index.js.map [22m[32m8.61 KB[39m
+2026-12-02T09:04:22.5796823Z [32mESM[39m ⚡️ Build success in 51ms
+2026-12-02T09:04:22.5797276Z [32mCJS[39m [1mdist/index.cjs     [22m[32m5.50 KB[39m
+2026-12-02T09:04:22.5797754Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m8.67 KB[39m
+2026-12-02T09:04:22.5798183Z [32mCJS[39m ⚡️ Build success in 54ms
+2026-12-02T09:04:22.5798523Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5798880Z [32mDTS[39m ⚡️ Build success in 3379ms
+2026-12-02T09:04:22.5799334Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.31 KB[39m
+2026-12-02T09:04:22.5799774Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.31 KB[39m
+2026-12-02T09:04:22.5800267Z ##[endgroup]
+2026-12-02T09:04:22.5801086Z ##[group]@richkitjs/extension-typography:build
+2026-12-02T09:04:22.5801475Z cache hit, replaying logs 86040ba6c9d83dcf
+2026-12-02T09:04:22.5801688Z 
+2026-12-02T09:04:22.5802141Z > @richkitjs/extension-typography@0.1.2 build /home/runner/work/richkit/richkit/packages/extension-typography
+2026-12-02T09:04:22.5802651Z > tsup
+2026-12-02T09:04:22.5802768Z 
+2026-12-02T09:04:22.5802994Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5803381Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5803715Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5804387Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-typography/tsup.config.ts
+2026-12-02T09:04:22.5804950Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5805276Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5805596Z [34mESM[39m Build start
+2026-12-02T09:04:22.5805861Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5806242Z [32mESM[39m [1mdist/index.js     [22m[32m1.11 KB[39m
+2026-12-02T09:04:22.5806703Z [32mESM[39m [1mdist/index.js.map [22m[32m2.08 KB[39m
+2026-12-02T09:04:22.5807104Z [32mESM[39m ⚡️ Build success in 65ms
+2026-12-02T09:04:22.5807524Z [32mCJS[39m [1mdist/index.cjs     [22m[32m2.19 KB[39m
+2026-12-02T09:04:22.5807995Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m2.11 KB[39m
+2026-12-02T09:04:22.5808384Z [32mCJS[39m ⚡️ Build success in 68ms
+2026-12-02T09:04:22.5808687Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5809008Z [32mDTS[39m ⚡️ Build success in 3175ms
+2026-12-02T09:04:22.5809415Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m132.00 B[39m
+2026-12-02T09:04:22.5809858Z [32mDTS[39m [1mdist/index.d.cts [22m[32m132.00 B[39m
+2026-12-02T09:04:22.5810323Z ##[endgroup]
+2026-12-02T09:04:22.5810957Z ##[group]@richkitjs/extension-paste-handler:build
+2026-12-02T09:04:22.5811336Z cache hit, replaying logs 85f31fe1fef1dcab
+2026-12-02T09:04:22.5811535Z 
+2026-12-02T09:04:22.5812002Z > @richkitjs/extension-paste-handler@0.2.2 build /home/runner/work/richkit/richkit/packages/extension-paste-handler
+2026-12-02T09:04:22.5812539Z > tsup
+2026-12-02T09:04:22.5812652Z 
+2026-12-02T09:04:22.5812866Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5813237Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5813563Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5814219Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-paste-handler/tsup.config.ts
+2026-12-02T09:04:22.5814785Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5815104Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5815412Z [34mESM[39m Build start
+2026-12-02T09:04:22.5815683Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5816061Z [32mCJS[39m [1mdist/index.cjs     [22m[32m7.18 KB[39m
+2026-12-02T09:04:22.5816539Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m11.76 KB[39m
+2026-12-02T09:04:22.5816949Z [32mCJS[39m ⚡️ Build success in 53ms
+2026-12-02T09:04:22.5817373Z [32mESM[39m [1mdist/index.js     [22m[32m5.79 KB[39m
+2026-12-02T09:04:22.5817849Z [32mESM[39m [1mdist/index.js.map [22m[32m11.69 KB[39m
+2026-12-02T09:04:22.5818252Z [32mESM[39m ⚡️ Build success in 53ms
+2026-12-02T09:04:22.5818705Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5819033Z [32mDTS[39m ⚡️ Build success in 1546ms
+2026-12-02T09:04:22.5819433Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m1.30 KB[39m
+2026-12-02T09:04:22.5819875Z [32mDTS[39m [1mdist/index.d.cts [22m[32m1.30 KB[39m
+2026-12-02T09:04:22.5820322Z ##[endgroup]
+2026-12-02T09:04:22.5881091Z ##[group]@richkitjs/extension-ai:build
+2026-12-02T09:04:22.5881461Z cache hit, replaying logs 0952145028f9af61
+2026-12-02T09:04:22.5881674Z 
+2026-12-02T09:04:22.5882024Z > @richkitjs/extension-ai@0.4.0 build /home/runner/work/richkit/richkit/packages/extension-ai
+2026-12-02T09:04:22.5882454Z > tsup
+2026-12-02T09:04:22.5882576Z 
+2026-12-02T09:04:22.5882846Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5883260Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5883767Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5884386Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/extension-ai/tsup.config.ts
+2026-12-02T09:04:22.5884929Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5885263Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5885611Z [34mESM[39m Build start
+2026-12-02T09:04:22.5885914Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5886328Z [32mESM[39m [1mdist/index.js     [22m[32m8.23 KB[39m
+2026-12-02T09:04:22.5886834Z [32mESM[39m [1mdist/index.js.map [22m[32m19.51 KB[39m
+2026-12-02T09:04:22.5887273Z [32mESM[39m ⚡️ Build success in 36ms
+2026-12-02T09:04:22.5887729Z [32mCJS[39m [1mdist/index.cjs     [22m[32m9.60 KB[39m
+2026-12-02T09:04:22.5888245Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m19.55 KB[39m
+2026-12-02T09:04:22.5888688Z [32mCJS[39m ⚡️ Build success in 41ms
+2026-12-02T09:04:22.5889030Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5889394Z [32mDTS[39m ⚡️ Build success in 1398ms
+2026-12-02T09:04:22.5889852Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m2.95 KB[39m
+2026-12-02T09:04:22.5890322Z [32mDTS[39m [1mdist/index.d.cts [22m[32m2.95 KB[39m
+2026-12-02T09:04:22.5891068Z ##[endgroup]
+2026-12-02T09:04:22.5891467Z ##[group]@richkitjs/starter-kit:build
+2026-12-02T09:04:22.5891835Z cache hit, replaying logs 7a7909128a9a3dce
+2026-12-02T09:04:22.5892041Z 
+2026-12-02T09:04:22.5892385Z > @richkitjs/starter-kit@0.3.2 build /home/runner/work/richkit/richkit/packages/starter-kit
+2026-12-02T09:04:22.5892846Z > tsup
+2026-12-02T09:04:22.5892970Z 
+2026-12-02T09:04:22.5893208Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5893622Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5893972Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5894615Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/starter-kit/tsup.config.ts
+2026-12-02T09:04:22.5895214Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5895560Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5895875Z [34mESM[39m Build start
+2026-12-02T09:04:22.5896171Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5896588Z [32mESM[39m [1mdist/index.js     [22m[32m3.54 KB[39m
+2026-12-02T09:04:22.5897065Z [32mESM[39m [1mdist/index.js.map [22m[32m4.81 KB[39m
+2026-12-02T09:04:22.5897474Z [32mESM[39m ⚡️ Build success in 30ms
+2026-12-02T09:04:22.5897875Z [32mCJS[39m [1mdist/index.cjs     [22m[32m8.60 KB[39m
+2026-12-02T09:04:22.5898358Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m4.88 KB[39m
+2026-12-02T09:04:22.5898791Z [32mCJS[39m ⚡️ Build success in 34ms
+2026-12-02T09:04:22.5899127Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5899454Z [32mDTS[39m ⚡️ Build success in 1534ms
+2026-12-02T09:04:22.5899886Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m3.90 KB[39m
+2026-12-02T09:04:22.5900580Z [32mDTS[39m [1mdist/index.d.cts [22m[32m3.90 KB[39m
+2026-12-02T09:04:22.5901082Z ##[endgroup]
+2026-12-02T09:04:22.5901454Z ##[group]@richkitjs/react:build
+2026-12-02T09:04:22.5901795Z cache hit, replaying logs f1c5b0cd6ccd12a6
+2026-12-02T09:04:22.5901988Z 
+2026-12-02T09:04:22.5902282Z > @richkitjs/react@0.5.0 build /home/runner/work/richkit/richkit/packages/react
+2026-12-02T09:04:22.5902874Z > tsup
+2026-12-02T09:04:22.5902996Z 
+2026-12-02T09:04:22.5903198Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:22.5903585Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:22.5903911Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:22.5904489Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/react/tsup.config.ts
+2026-12-02T09:04:22.5904988Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:22.5905315Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:22.5905619Z [34mESM[39m Build start
+2026-12-02T09:04:22.5905895Z [34mCJS[39m Build start
+2026-12-02T09:04:22.5906164Z [34mDTS[39m Build start
+2026-12-02T09:04:22.5906659Z [32mCJS[39m [1mdist/index.cjs     [22m[32m204.74 KB[39m
+2026-12-02T09:04:22.5907171Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m433.20 KB[39m
+2026-12-02T09:04:22.5907677Z [32mCJS[39m ⚡️ Build success in 2379ms
+2026-12-02T09:04:22.5908107Z [32mESM[39m [1mdist/index.js     [22m[32m193.87 KB[39m
+2026-12-02T09:04:22.5908590Z [32mESM[39m [1mdist/index.js.map [22m[32m432.22 KB[39m
+2026-12-02T09:04:22.5908996Z [32mESM[39m ⚡️ Build success in 2381ms
+2026-12-02T09:04:22.5909360Z [32mDTS[39m ⚡️ Build success in 5077ms
+2026-12-02T09:04:22.5909777Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m33.83 KB[39m
+2026-12-02T09:04:22.5910234Z [32mDTS[39m [1mdist/index.d.cts [22m[32m33.83 KB[39m
+2026-12-02T09:04:22.5977304Z ##[endgroup]
+2026-12-02T09:04:28.9463641Z ##[group]@richkitjs/ai-openai:test
+2026-12-02T09:04:28.9611241Z cache miss, executing ae4bf3416f0fe5a1
+2026-12-02T09:04:28.9685258Z 
+2026-12-02T09:04:28.9759761Z > @richkitjs/ai-openai@0.4.0 test /home/runner/work/richkit/richkit/packages/ai-openai
+2026-12-02T09:04:28.9816503Z > vitest run
+2026-12-02T09:04:28.9919918Z 
+2026-12-02T09:04:29.0020768Z 
+2026-12-02T09:04:29.0072934Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/ai-openai[39m
+2026-12-02T09:04:29.0175538Z 
+2026-12-02T09:04:29.0246296Z  [32m✓[39m src/__tests__/openai.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 73[2mms[22m[39m
+2026-12-02T09:04:29.0347328Z 
+2026-12-02T09:04:29.0411363Z [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+2026-12-02T09:04:29.0521748Z [2m      Tests [22m [1m[32m9 passed[39m[22m[90m (9)[39m
+2026-12-02T09:04:29.0597533Z [2m   Start at [22m 09:04:24
+2026-12-02T09:04:29.0741386Z [2m   Duration [22m 4.59s[2m (environment 89%, transform 7%, tests 2%, import 1%, worker 1%)[22m
+2026-12-02T09:04:29.0793117Z 
+2026-12-02T09:04:29.0861302Z ##[endgroup]
+2026-12-02T09:04:29.0951513Z ##[group]@richkitjs/editors:build
+2026-12-02T09:04:29.1071170Z cache hit, replaying logs 33279552526c87e8
+2026-12-02T09:04:29.1131020Z 
+2026-12-02T09:04:29.1216572Z > @richkitjs/editors@0.5.0 build /home/runner/work/richkit/richkit/packages/editors
+2026-12-02T09:04:29.1355552Z > tsup
+2026-12-02T09:04:29.1486631Z 
+2026-12-02T09:04:29.1581585Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:29.1649696Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:29.1746000Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:29.1823768Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/editors/tsup.config.ts
+2026-12-02T09:04:29.1958088Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:29.2046902Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:29.2113340Z [34mESM[39m Build start
+2026-12-02T09:04:29.2251064Z [34mCJS[39m Build start
+2026-12-02T09:04:29.2315621Z [32mCJS[39m [1mdist/index.cjs     [22m[32m30.57 KB[39m
+2026-12-02T09:04:29.2421304Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m62.38 KB[39m
+2026-12-02T09:04:29.2518379Z [32mCJS[39m ⚡️ Build success in 248ms
+2026-12-02T09:04:29.2633278Z [32mESM[39m [1mdist/index.js     [22m[32m27.67 KB[39m
+2026-12-02T09:04:29.2773702Z [32mESM[39m [1mdist/index.js.map [22m[32m61.68 KB[39m
+2026-12-02T09:04:29.2891214Z [32mESM[39m ⚡️ Build success in 364ms
+2026-12-02T09:04:29.2951135Z [34mDTS[39m Build start
+2026-12-02T09:04:29.3081210Z [32mDTS[39m ⚡️ Build success in 1268ms
+2026-12-02T09:04:29.3141441Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m7.17 KB[39m
+2026-12-02T09:04:29.3201225Z [32mDTS[39m [1mdist/index.d.cts [22m[32m7.17 KB[39m
+2026-12-02T09:04:29.3261234Z ##[endgroup]
+2026-12-02T09:04:29.3401323Z ##[group]@richkitjs/editors-pro:build
+2026-12-02T09:04:29.3533993Z cache hit, replaying logs de72b3b4ead0bac3
+2026-12-02T09:04:29.3640862Z 
+2026-12-02T09:04:29.3741264Z > @richkitjs/editors-pro@0.4.0 build /home/runner/work/richkit/richkit/packages/editors-pro
+2026-12-02T09:04:29.3831740Z > tsup
+2026-12-02T09:04:29.3904236Z 
+2026-12-02T09:04:29.3991954Z [34mCLI[39m Building entry: src/index.ts
+2026-12-02T09:04:29.4023977Z [34mCLI[39m Using tsconfig: tsconfig.json
+2026-12-02T09:04:29.4101104Z [34mCLI[39m tsup v8.5.1
+2026-12-02T09:04:29.4132639Z [34mCLI[39m Using tsup config: /home/runner/work/richkit/richkit/packages/editors-pro/tsup.config.ts
+2026-12-02T09:04:29.4182887Z [34mCLI[39m Target: es2022
+2026-12-02T09:04:29.4245129Z [34mCLI[39m Cleaning output folder
+2026-12-02T09:04:29.4291260Z [34mESM[39m Build start
+2026-12-02T09:04:29.4334808Z [34mCJS[39m Build start
+2026-12-02T09:04:29.4470999Z [34mDTS[39m Build start
+2026-12-02T09:04:29.4595463Z [32mESM[39m [1mdist/index.js     [22m[32m74.47 KB[39m
+2026-12-02T09:04:29.4745402Z [32mESM[39m [1mdist/index.js.map [22m[32m152.40 KB[39m
+2026-12-02T09:04:29.4856996Z [32mESM[39m ⚡️ Build success in 545ms
+2026-12-02T09:04:29.5006102Z [32mCJS[39m [1mdist/index.cjs     [22m[32m82.08 KB[39m
+2026-12-02T09:04:29.5209012Z [32mCJS[39m [1mdist/index.cjs.map [22m[32m153.52 KB[39m
+2026-12-02T09:04:29.5358574Z [32mCJS[39m ⚡️ Build success in 545ms
+2026-12-02T09:04:29.5471165Z [32mDTS[39m ⚡️ Build success in 2261ms
+2026-12-02T09:04:29.5581263Z [32mDTS[39m [1mdist/index.d.ts  [22m[32m8.46 KB[39m
+2026-12-02T09:04:29.5627521Z [32mDTS[39m [1mdist/index.d.cts [22m[32m8.46 KB[39m
+2026-12-02T09:04:29.5701211Z ##[endgroup]
+2026-12-02T09:04:29.7641615Z ##[group]@richkitjs/ai-anthropic:test
+2026-12-02T09:04:29.7661662Z cache miss, executing c98cf7c6f02dacc7
+2026-12-02T09:04:29.7780929Z 
+2026-12-02T09:04:29.7811579Z > @richkitjs/ai-anthropic@0.4.0 test /home/runner/work/richkit/richkit/packages/ai-anthropic
+2026-12-02T09:04:29.7931180Z > vitest run
+2026-12-02T09:04:29.8071040Z 
+2026-12-02T09:04:29.8190915Z 
+2026-12-02T09:04:29.8354915Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/ai-anthropic[39m
+2026-12-02T09:04:29.8490683Z 
+2026-12-02T09:04:29.8581942Z  [32m✓[39m src/__tests__/anthropic.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 144[2mms[22m[39m
+2026-12-02T09:04:29.8670221Z 
+2026-12-02T09:04:29.8701427Z [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+2026-12-02T09:04:29.8841455Z [2m      Tests [22m [1m[32m14 passed[39m[22m[90m (14)[39m
+2026-12-02T09:04:29.8893192Z [2m   Start at [22m 09:04:24
+2026-12-02T09:04:29.8981664Z [2m   Duration [22m 5.07s[2m (environment 86%, transform 9%, tests 3%, import 1%)[22m
+2026-12-02T09:04:29.9170624Z 
+2026-12-02T09:04:29.9301262Z ##[endgroup]
+2026-12-02T09:04:29.9355566Z [;31m@richkitjs/license:test[;0m
+2026-12-02T09:04:29.9449613Z cache miss, executing 288e368ca12b60c6
+2026-12-02T09:04:29.9610639Z 
+2026-12-02T09:04:29.9731995Z > @richkitjs/license@0.4.0 test /home/runner/work/richkit/richkit/packages/license
+2026-12-02T09:04:29.9881102Z > vitest run
+2026-12-02T09:04:30.0040940Z 
+2026-12-02T09:04:30.0115284Z 
+2026-12-02T09:04:30.0167557Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/license[39m
+2026-12-02T09:04:30.0358095Z 
+2026-12-02T09:04:30.0441677Z  [32m✓[39m src/__tests__/key.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 203[2mms[22m[39m
+2026-12-02T09:04:30.0501826Z  [31m❯[39m src/__tests__/require-pro.test.ts [2m([22m[2m16 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 617[2mms[22m[39m
+2026-12-02T09:04:30.0551191Z    [31m❯[39m requirePro [2m(6)[22m
+2026-12-02T09:04:30.0571820Z      [33m[2m✓[22m[39m shows one badge and one warning on production hosts without a key[33m 372[2mms[22m[39m
+2026-12-02T09:04:30.0572989Z      [32m✓[39m shows nothing with a valid key[32m 49[2mms[22m[39m
+2026-12-02T09:04:30.0573757Z      [32m✓[39m removes the badge when a valid key arrives later[32m 60[2mms[22m[39m
+2026-12-02T09:04:30.0574640Z      [32m✓[39m accepts a key handed to requirePro, the way a prop or option does[32m 40[2mms[22m[39m
+2026-12-02T09:04:30.0575690Z      [32m✓[39m ignores an empty key, so an unset env var cannot clear a registered one[32m 26[2mms[22m[39m
+2026-12-02T09:04:30.0576691Z [31m     [31m×[31m shows the badge for a forged key[39m[32m 43[2mms[22m[39m
+2026-12-02T09:04:30.0577327Z    [32m✓[39m isDevelopmentHost [2m(10)[22m
+2026-12-02T09:04:30.0578293Z      [32m✓[39m localhost over http: is development[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0579050Z      [32m✓[39m 127.0.0.1 over http: is development[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0580880Z      [32m✓[39m [::1] over http: is development[32m 11[2mms[22m[39m
+2026-12-02T09:04:30.0581687Z      [32m✓[39m myapp.local over http: is development[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0582289Z      [32m✓[39m site.test over https: is development[32m 2[2mms[22m[39m
+2026-12-02T09:04:30.0582880Z      [32m✓[39m app.localhost over http: is development[32m 2[2mms[22m[39m
+2026-12-02T09:04:30.0583435Z      [32m✓[39m  over file: is development[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0583968Z      [32m✓[39m example.com is production[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0584518Z      [32m✓[39m 192.168.1.10 is production[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0585089Z      [32m✓[39m staging.acme.io is production[32m 0[2mms[22m[39m
+2026-12-02T09:04:30.0585776Z 
+2026-12-02T09:04:30.0586193Z [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+2026-12-02T09:04:30.0586631Z 
+2026-12-02T09:04:30.0587232Z [41m[1m FAIL [22m[49m src/__tests__/require-pro.test.ts[2m > [22mrequirePro[2m > [22mshows the badge for a forged key
+2026-12-02T09:04:30.0587964Z [31m[1mAssertionError[22m: expected null not to be null[39m
+2026-12-02T09:04:30.0588566Z [36m [2m❯[22m src/__tests__/require-pro.test.ts:[2m64:25[22m[39m
+2026-12-02T09:04:30.0589149Z     [90m 62|[39m     [34mrequirePro[39m([32m'docx'[39m)
+2026-12-02T09:04:30.0589678Z     [90m 63|[39m     [35mawait[39m [34msettle[39m()
+2026-12-02T09:04:30.0590507Z     [90m 64|[39m     [34mexpect[39m([34mbadge[39m())[33m.[39mnot[33m.[39m[34mtoBeNull[39m()
+2026-12-02T09:04:30.0591158Z     [90m   |[39m                         [31m^[39m
+2026-12-02T09:04:30.0591530Z     [90m 65|[39m   })
+2026-12-02T09:04:30.0591855Z     [90m 66|[39m })
+2026-12-02T09:04:30.0592224Z 
+2026-12-02T09:04:30.0592623Z [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+2026-12-02T09:04:30.0592889Z 
+2026-12-02T09:04:30.0592999Z 
+2026-12-02T09:04:30.0593476Z [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+2026-12-02T09:04:30.0601535Z [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m30 passed[39m[22m[90m (31)[39m
+2026-12-02T09:04:30.0602157Z [2m   Start at [22m 09:04:24
+2026-12-02T09:04:30.0602813Z [2m   Duration [22m 5.26s[2m (environment 71%, tests 15%, transform 10%, import 3%, worker 1%)[22m
+2026-12-02T09:04:30.0603223Z 
+2026-12-02T09:04:30.0603305Z 
+2026-12-02T09:04:30.0617942Z ##[error]AssertionError: expected null not to be null
+ ❯ src/__tests__/require-pro.test.ts:64:25
+
+
+2026-12-02T09:04:30.0619773Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.0620850Z ##[group]@richkitjs/editors-pro:test
+2026-12-02T09:04:30.0621300Z cache miss, executing f34699e38b54bd0a
+2026-12-02T09:04:30.0621836Z ##[endgroup]
+2026-12-02T09:04:30.1008094Z ##[group]@richkitjs/vue:test
+2026-12-02T09:04:30.1055974Z cache miss, executing 0ed76464a5057930
+2026-12-02T09:04:30.1080868Z 
+2026-12-02T09:04:30.1111277Z > @richkitjs/vue@0.2.0 test /home/runner/work/richkit/richkit/packages/vue
+2026-12-02T09:04:30.1111936Z > vitest run
+2026-12-02T09:04:30.1145987Z 
+2026-12-02T09:04:30.1154501Z 
+2026-12-02T09:04:30.1155464Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/vue[39m
+2026-12-02T09:04:30.1182642Z 
+2026-12-02T09:04:30.1183923Z  [32m✓[39m src/__tests__/RichViewer.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 154[2mms[22m[39m
+2026-12-02T09:04:30.1185126Z  [32m✓[39m src/__tests__/bindings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 381[2mms[22m[39m
+2026-12-02T09:04:30.1185771Z 
+2026-12-02T09:04:30.1186307Z [2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+2026-12-02T09:04:30.1187304Z [2m      Tests [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+2026-12-02T09:04:30.1187918Z [2m   Start at [22m 09:04:24
+2026-12-02T09:04:30.1188702Z [2m   Duration [22m 5.47s[2m (environment 74%, import 13%, transform 7%, tests 6%)[22m
+2026-12-02T09:04:30.1189257Z 
+2026-12-02T09:04:30.1189713Z ##[endgroup]
+2026-12-02T09:04:30.1190535Z ##[group]integration-tests:test
+2026-12-02T09:04:30.1241488Z cache miss, executing 150c08881146e17d
+2026-12-02T09:04:30.1257402Z 
+2026-12-02T09:04:30.1270047Z > integration-tests@0.0.2 test /home/runner/work/richkit/richkit/tests/integration
+2026-12-02T09:04:30.1304284Z > vitest run
+2026-12-02T09:04:30.1315896Z 
+2026-12-02T09:04:30.1316094Z 
+2026-12-02T09:04:30.1356457Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/tests/integration[39m
+2026-12-02T09:04:30.1380933Z 
+2026-12-02T09:04:30.1385050Z [90mstderr[2m | src/extensions.test.ts[2m > [22m[2mtext-align extension[2m > [22m[2msets textAlign on paragraph
+2026-12-02T09:04:30.1402786Z [22m[39mTextSelection endpoint not pointing into a node with inline content (doc)
+2026-12-02T09:04:30.1476088Z 
+2026-12-02T09:04:30.1477077Z  [32m✓[39m src/track-changes.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 657[2mms[22m[39m
+2026-12-02T09:04:30.1478597Z  [32m✓[39m src/table-insert.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 947[2mms[22m[39m
+2026-12-02T09:04:30.1479525Z [90mstderr[2m | src/table-insert.test.ts[2m > [22m[2mtable manipulation[2m > [22m[2maddRowAfter increases row count
+2026-12-02T09:04:30.1480682Z [22m[39mTextSelection endpoint not pointing into a node with inline content (table_header)
+2026-12-02T09:04:30.1481116Z 
+2026-12-02T09:04:30.1481490Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1482139Z ##[endgroup]
+2026-12-02T09:04:30.1482716Z ##[group]@richkitjs/extension-ai:test
+2026-12-02T09:04:30.1483183Z cache miss, executing 87f8773c996abb5c
+2026-12-02T09:04:30.1483455Z 
+2026-12-02T09:04:30.1483884Z > @richkitjs/extension-ai@0.4.0 test /home/runner/work/richkit/richkit/packages/extension-ai
+2026-12-02T09:04:30.1485415Z > vitest run
+2026-12-02T09:04:30.1485858Z 
+2026-12-02T09:04:30.1485938Z 
+2026-12-02T09:04:30.1486538Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/extension-ai[39m
+2026-12-02T09:04:30.1486998Z 
+2026-12-02T09:04:30.1487345Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1487962Z ##[endgroup]
+2026-12-02T09:04:30.1488458Z ##[group]@richkitjs/react:test
+2026-12-02T09:04:30.1488885Z cache miss, executing 675e8c8d41efceda
+2026-12-02T09:04:30.1489165Z 
+2026-12-02T09:04:30.1489529Z > @richkitjs/react@0.5.0 test /home/runner/work/richkit/richkit/packages/react
+2026-12-02T09:04:30.1490086Z > vitest run --passWithNoTests
+2026-12-02T09:04:30.1490607Z 
+2026-12-02T09:04:30.1491507Z [33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic' }`
+2026-12-02T09:04:30.1492228Z 
+2026-12-02T09:04:30.1492757Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/react[39m
+2026-12-02T09:04:30.1493227Z 
+2026-12-02T09:04:30.1493595Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1494198Z ##[endgroup]
+2026-12-02T09:04:30.1701837Z ##[group]@richkitjs/core:test
+2026-12-02T09:04:30.1740968Z cache miss, executing 38db5746959414f4
+2026-12-02T09:04:30.1741381Z 
+2026-12-02T09:04:30.1742296Z > @richkitjs/core@0.3.0 test /home/runner/work/richkit/richkit/packages/core
+2026-12-02T09:04:30.1742814Z > vitest run
+2026-12-02T09:04:30.1743008Z 
+2026-12-02T09:04:30.1743058Z 
+2026-12-02T09:04:30.1743706Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/core[39m
+2026-12-02T09:04:30.1744155Z 
+2026-12-02T09:04:30.1744675Z  [32m✓[39m src/__tests__/commands.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 199[2mms[22m[39m
+2026-12-02T09:04:30.1745734Z  [32m✓[39m src/__tests__/lists.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 278[2mms[22m[39m
+2026-12-02T09:04:30.1746633Z  [32m✓[39m src/__tests__/html.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 430[2mms[22m[39m
+2026-12-02T09:04:30.1747371Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1747978Z ##[endgroup]
+2026-12-02T09:04:30.1842882Z ##[group]@richkitjs/editors:test
+2026-12-02T09:04:30.1854478Z cache miss, executing 7348c9e4b82f8c30
+2026-12-02T09:04:30.1854724Z 
+2026-12-02T09:04:30.1855012Z > @richkitjs/editors@0.5.0 test /home/runner/work/richkit/richkit/packages/editors
+2026-12-02T09:04:30.1855405Z > vitest run --passWithNoTests
+2026-12-02T09:04:30.1855534Z 
+2026-12-02T09:04:30.1856350Z [33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic' }`
+2026-12-02T09:04:30.1856922Z 
+2026-12-02T09:04:30.1857255Z [1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/runner/work/richkit/richkit/packages/editors[39m
+2026-12-02T09:04:30.1857545Z 
+2026-12-02T09:04:30.1857835Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1858314Z ##[endgroup]
+2026-12-02T09:04:30.1858609Z ##[group]e2e:test
+2026-12-02T09:04:30.1858821Z cache miss, executing 33f8b2fb020c3912
+2026-12-02T09:04:30.1858965Z 
+2026-12-02T09:04:30.1859120Z > e2e@0.0.0 test /home/runner/work/richkit/richkit/tests/e2e
+2026-12-02T09:04:30.1859433Z > playwright test
+2026-12-02T09:04:30.1859558Z 
+2026-12-02T09:04:30.1859565Z 
+2026-12-02T09:04:30.1859740Z Error: Process from config.webServer exited early.
+2026-12-02T09:04:30.1861658Z ##[error]Error: Process from config.webServer exited early.
+2026-12-02T09:04:30.1862573Z 
+2026-12-02T09:04:30.1862581Z 
+2026-12-02T09:04:30.1866676Z  ELIFECYCLE  Test failed. See above for more details.
+2026-12-02T09:04:30.1867199Z ##[endgroup]
+2026-12-02T09:04:30.1868624Z ##[error]command (/home/runner/work/richkit/richkit/packages/license) /home/runner/setup-pnpm/node_modules/.bin/pnpm run test exited (1)
+2026-12-02T09:04:30.1873253Z @richkitjs/license#test:  ERROR  command (/home/runner/work/richkit/richkit/packages/license) /home/runner/setup-pnpm/node_modules/.bin/pnpm run test exited (1)
+2026-12-02T09:04:30.1874168Z 
+2026-12-02T09:04:30.1874338Z  Tasks:    56 successful, 65 total
+2026-12-02T09:04:30.1874674Z Cached:    54 cached, 65 total
+2026-12-02T09:04:30.1874938Z   Time:    7.795s 
+2026-12-02T09:04:30.1875209Z Failed:    @richkitjs/license#test
+2026-12-02T09:04:30.1875382Z 
+2026-12-02T09:04:30.1875558Z  ERROR  run failed: command  exited (1)
+2026-12-02T09:04:30.2003292Z ##[error]Process completed with exit code 1.

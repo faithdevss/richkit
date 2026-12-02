@@ -11,6 +11,10 @@ const { __resetLicenseForTests, isDevelopmentHost, requirePro, setLicenseKey } =
 
 const badge = () => document.getElementById('richkit-pro-unlicensed')
 const settle = () => new Promise((r) => setTimeout(r, 20))
+// The badge appears after a timer tick and an async signature check, so a fixed
+// wait is flaky on a slow runner. Poll for states that have to *arrive*.
+const appears = () => vi.waitFor(() => expect(badge()).not.toBeNull(), { timeout: 2000 })
+const disappears = () => vi.waitFor(() => expect(badge()).toBeNull(), { timeout: 2000 })
 
 describe('requirePro', () => {
   beforeAll(() => {
@@ -21,7 +25,7 @@ describe('requirePro', () => {
   it('shows one badge and one warning on production hosts without a key', async () => {
     requirePro('docx')
     requirePro('track-changes')
-    await settle()
+    await appears()
     expect(document.querySelectorAll('#richkit-pro-unlicensed')).toHaveLength(1)
     expect(console.warn).toHaveBeenCalledTimes(1)
   })
@@ -35,11 +39,9 @@ describe('requirePro', () => {
 
   it('removes the badge when a valid key arrives later', async () => {
     requirePro('docx')
-    await settle()
-    expect(badge()).not.toBeNull()
+    await appears()
     setLicenseKey(await signLicensePayload(payload, keys.privateKey))
-    await settle()
-    expect(badge()).toBeNull()
+    await disappears()
   })
 
   it('accepts a key handed to requirePro, the way a prop or option does', async () => {
@@ -60,8 +62,7 @@ describe('requirePro', () => {
     const other = await makeKeyPair()
     setLicenseKey(await signLicensePayload(payload, other.privateKey))
     requirePro('docx')
-    await settle()
-    expect(badge()).not.toBeNull()
+    await appears()
   })
 })
 
