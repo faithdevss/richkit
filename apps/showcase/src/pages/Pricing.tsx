@@ -4,13 +4,14 @@ import { Icon } from '../components/SiteIcons'
 import {
   CHECKOUT_BUSINESS,
   CHECKOUT_LIFETIME,
+  CHECKOUT_SOLO,
   CHECKOUT_STARTUP,
   lemonConfigured,
   useLemonCheckout,
 } from '../lib/lemonsqueezy'
 
 // Where "talk to a human" goes — purchase orders, signed agreements, SLAs.
-const CONTACT = 'mailto:contact.faithdevs@gmail.com?subject=RichKit%20licence%20enquiry'
+const CONTACT = 'mailto:contact@faithdevs.com?subject=RichKit%20licence%20enquiry'
 
 type Plan = {
   tag: string
@@ -100,16 +101,16 @@ const FAQ: { q: string; a: ReactNode }[] = [
     q: 'I lost my key — can you resend it?',
     a: (
       <>
-        Email <a href="mailto:contact.faithdevs@gmail.com">contact.faithdevs@gmail.com</a> from the address you
-        bought with. We check the order and resend the same key to that address — nothing is
-        revoked, so a live build keeps working meanwhile. Keys can also be locked to your own
-        domains on request; see the <Link to="/docs/licensing">licensing docs</Link>.
+        Email <a href="mailto:contact@faithdevs.com">contact@faithdevs.com</a> from the
+        address you bought with. We check the order and resend the same key to that address —
+        nothing is revoked, so a live build keeps working meanwhile. Keys can also be locked to your
+        own domains on request; see the <Link to="/docs/licensing">licensing docs</Link>.
       </>
     ),
   },
   {
     q: 'Is Pro really free for solo developers?',
-    a: 'Yes. If you are one person, with no employees, contractors or co-developers using it, and you are not building for a team or company of more than one developer, you may use every Pro package in production at no cost, for as long as you stay solo. The small “unlicensed” badge may still show. The moment a second developer joins, buy Startup within 30 days.',
+    a: 'Yes. If you are one person, with no employees, contractors or co-developers using it, and you are not building for a team or company of more than one developer, you may use every Pro package in production at no cost, for as long as you stay solo. Claim a free solo key on this page to remove the small “unlicensed” badge; it lasts 12 months and you claim a new one to renew, confirming each time that you still work alone. The moment a second developer joins, buy Startup within 30 days.',
   },
   {
     q: 'What happens without a key?',
@@ -211,7 +212,9 @@ export function Pricing() {
               <div className="price-amount">
                 <b>$0</b>
               </div>
-              <p className="price-note">MIT core free for everyone. Pro free for solo developers.</p>
+              <p className="price-note">
+                MIT core free for everyone. Pro free for solo developers.
+              </p>
             </div>
             <ul className="price-list">
               {FREE_INCLUDES.map((f) => (
@@ -225,6 +228,15 @@ export function Pricing() {
               <Icon name="code" size={17} />
               Start building
             </Link>
+            {lemonConfigured && CHECKOUT_SOLO && (
+              <button
+                type="button"
+                className="btn-secondary price-cta"
+                onClick={() => CHECKOUT_SOLO && openCheckout(CHECKOUT_SOLO)}
+              >
+                Claim free solo key
+              </button>
+            )}
           </div>
 
           {PLANS.map((plan) => (

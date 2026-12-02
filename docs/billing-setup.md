@@ -19,7 +19,7 @@ Pricing page ──► Lemon Squeezy checkout ──► buyer pays, enters email
 Lemon Squeezy collects the buyer's email at checkout and hands it to the licence
 server in the webhook. Nobody types an email in by hand.
 
-**Contact address: `contact.faithdevs@gmail.com`.** Buyers are sent there for
+**Contact address: `contact@faithdevs.com`.** Buyers are sent there for
 support, it gets a copy of every key email, and replies to key emails are
 forwarded to it. It is never the *sender* — Gmail addresses cannot be verified
 in Resend, so key emails go out from `licenses@mail.richkit.dev` (step 4).
@@ -32,7 +32,7 @@ in Resend, so key emails go out from `licenses@mail.richkit.dev` (step 4).
 2. Store settings → set the currency to **USD**. The pricing page shows USD, so
    a BDT store would charge different amounts from what buyers read.
 3. Store settings → logo: `docs/icons/richkit-icon-rounded-1024.png`.
-4. Store settings → support email: `contact.faithdevs@gmail.com`. Lemon Squeezy
+4. Store settings → support email: `contact@faithdevs.com`. Lemon Squeezy
    prints it on receipts and invoices.
 5. Switch on **Test mode** (toggle at the bottom of the sidebar).
 
@@ -68,6 +68,14 @@ Fill each one in like this:
 |                    | Button text             | leave `View Order` (buyers get invoices there)                           |
 |                    | Button link             | leave `app.lemonsqueezy.com/my-orders`                                   |
 
+**Free solo product.** Create a fourth product, `RichKit Pro — Solo`, as a one-time
+product priced at $0 and map its variant to `VARIANT_SOLO`. The server mints a key
+covering every release that lapses 12 months later; renewing is claiming a new $0
+order. Add a required checkout checkbox or custom field: "I am the only developer
+using RichKit Pro and am not acting for a team or company." Lemon Squeezy keeps the
+order, so you hold a record of each attestation. Place one test order first and
+confirm the webhook arrives: the server only mints on `order_created` for this plan.
+
 **Descriptions**
 
 - Startup: `Every RichKit Pro package — DOCX, track changes, comments, AI and the Pro editors — for teams of 2–10 developers and one product or internal tool (solo developers use Pro free). Updates for a year.`
@@ -78,7 +86,7 @@ Fill each one in like this:
 
 ```
 Payment done. Your RichKit Pro licence key is on its way in a separate email —
-usually within a few minutes. Not there? Check spam, or email contact.faithdevs@gmail.com.
+usually within a few minutes. Not there? Check spam, or email contact@faithdevs.com.
 ```
 
 **Email receipt thank-you note**
@@ -87,7 +95,7 @@ usually within a few minutes. Not there? Check spam, or email contact.faithdevs@
 Thanks for buying RichKit Pro. Your licence key arrives in a separate email from
 licenses@mail.richkit.dev within a few minutes. Setup takes one line:
 https://faithdevss.github.io/richkit/docs/licensing
-Questions: contact.faithdevs@gmail.com
+Questions: contact@faithdevs.com
 ```
 
 ### Copy two values from each product
@@ -123,7 +131,7 @@ Settings → **Webhooks** → **+**:
 5. **API Keys → Create** → *Sending access*, restricted to that domain. Copy the
    `re_…` value (shown once).
 6. Replies: the key email says "reply to this email". Resend only sends, so
-   forward `licenses@mail.richkit.dev` to `contact.faithdevs@gmail.com`
+   forward `licenses@mail.richkit.dev` to `contact@faithdevs.com`
    (Cloudflare Email Routing is free; verify the Gmail address when it asks)
    or nobody will see those replies.
 
@@ -132,7 +140,7 @@ Smoke test before wiring the server:
 ```bash
 curl -X POST https://api.resend.com/emails \
   -H "Authorization: Bearer re_xxx" -H "Content-Type: application/json" \
-  -d '{"from":"RichKit <licenses@mail.richkit.dev>","to":"contact.faithdevs@gmail.com","subject":"test","text":"hello"}'
+  -d '{"from":"RichKit <licenses@mail.richkit.dev>","to":"contact@faithdevs.com","subject":"test","text":"hello"}'
 ```
 
 ## 5. Licence server
@@ -143,6 +151,7 @@ The `.env` it needs:
 
 ```bash
 LS_WEBHOOK_SECRET=<from step 3>
+VARIANT_SOLO=<variant id>
 VARIANT_STARTUP=<variant id>
 VARIANT_BUSINESS=<variant id>
 VARIANT_LIFETIME=<variant id>
@@ -153,7 +162,7 @@ EXPECTED_PUBLIC_KEY_X=<x from packages/license/src/public-key.ts>
 MAIL_PROVIDER=resend
 RESEND_API_KEY=re_xxx
 MAIL_FROM=RichKit <licenses@mail.richkit.dev>
-MAIL_BCC=contact.faithdevs@gmail.com   # a copy of every key you send
+MAIL_BCC=contact@faithdevs.com   # a copy of every key you send
 
 LIFETIME_HOLD_DAYS=35   # permanent lifetime key only after the refund window
 
@@ -170,6 +179,7 @@ GitHub → repo **Settings → Secrets and variables → Actions → Variables**
 
 | Variable              | Value                                              |
 | --------------------- | -------------------------------------------------- |
+| `LS_CHECKOUT_SOLO`    | Free solo checkout URL                             |
 | `LS_CHECKOUT_STARTUP` | Startup checkout URL                               |
 | `LS_CHECKOUT_BUSINESS`| Business checkout URL                              |
 | `LS_CHECKOUT_LIFETIME`| Lifetime checkout URL                              |
@@ -210,7 +220,7 @@ stays off and the licence server exists.
 
 ## Day-to-day
 
-- **Support mail** lands in `contact.faithdevs@gmail.com`: direct emails,
+- **Support mail** lands in `contact@faithdevs.com`: direct emails,
   replies to key emails (via the forward in step 4) and the BCC of every key.
   Check the sender matches an order before acting on it.
 - **Where are the buyers?** Lemon Squeezy → Customers / Orders / Subscriptions,

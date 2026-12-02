@@ -46,6 +46,7 @@ jobs:
           # Lemon Squeezy buy URLs ship in the bundle by design — they only
           # open a checkout. Leave these unset and the buy buttons fall back to
           # enquiry links rather than breaking the build.
+          VITE_LS_CHECKOUT_SOLO: ${{ vars.LS_CHECKOUT_SOLO }}
           VITE_LS_CHECKOUT_STARTUP: ${{ vars.LS_CHECKOUT_STARTUP }}
           VITE_LS_CHECKOUT_BUSINESS: ${{ vars.LS_CHECKOUT_BUSINESS }}
           VITE_LS_CHECKOUT_LIFETIME: ${{ vars.LS_CHECKOUT_LIFETIME }}

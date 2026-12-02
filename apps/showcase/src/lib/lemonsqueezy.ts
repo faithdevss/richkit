@@ -6,13 +6,16 @@ import { useCallback, useEffect, useState } from 'react'
 // Everything here is client-side on purpose: the showcase is a static bundle on
 // GitHub Pages with no server. Buy URLs are public by design — they only open a
 // checkout for a fixed product variant.
+export const CHECKOUT_SOLO = import.meta.env.VITE_LS_CHECKOUT_SOLO
 export const CHECKOUT_STARTUP = import.meta.env.VITE_LS_CHECKOUT_STARTUP
 export const CHECKOUT_BUSINESS = import.meta.env.VITE_LS_CHECKOUT_BUSINESS
 export const CHECKOUT_LIFETIME = import.meta.env.VITE_LS_CHECKOUT_LIFETIME
 
 // Forks and local clones have no buy URLs, and we would rather the buy buttons
 // degrade into "talk to a human" links than render as dead controls.
-export const lemonConfigured = Boolean(CHECKOUT_STARTUP || CHECKOUT_BUSINESS || CHECKOUT_LIFETIME)
+export const lemonConfigured = Boolean(
+  CHECKOUT_SOLO || CHECKOUT_STARTUP || CHECKOUT_BUSINESS || CHECKOUT_LIFETIME,
+)
 
 const SCRIPT_SRC = 'https://app.lemonsqueezy.com/js/lemon.js'
 

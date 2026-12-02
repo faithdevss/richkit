@@ -83,6 +83,7 @@ before(async () => {
       LS_WEBHOOK_SECRET: SECRET,
       RICHKIT_LICENSE_PRIVATE_KEY: keyPath,
       ORDERS_FILE: ordersFile,
+      VARIANT_SOLO: '333',
       VARIANT_BUSINESS: '111',
       VARIANT_LIFETIME: '222',
       LIFETIME_HOLD_DAYS: '35',
@@ -283,6 +284,57 @@ test('an unrelated subscription_updated does not re-issue', async () => {
     meta: { event_name: 'subscription_updated' },
   })
   assert.equal((await response.json()).status, 'duplicate')
+  assert.equal(records().length, before)
+})
+
+test('a free solo order mints a key that covers every release but lapses in a year', async () => {
+  const created = new Date().toISOString()
+  const response = await post('/webhooks/lemonsqueezy', {
+    meta: { event_name: 'order_created' },
+    data: {
+      id: '950001',
+      attributes: {
+        status: 'paid',
+        user_name: 'Solo Dev',
+        user_email: 'solo@dev.test',
+        created_at: created,
+        first_order_item: { variant_id: 333 },
+      },
+    },
+  })
+  assert.equal((await response.json()).status, 'issued')
+
+  const record = latest('ls_order_950001')
+  const year = new Date(created)
+  year.setUTCFullYear(year.getUTCFullYear() + 1)
+  assert.equal(record.payload.plan, 'solo')
+  assert.equal(record.payload.updatesUntil, null)
+  assert.equal(record.payload.expires, year.toISOString().slice(0, 10))
+  assert.equal(record.finalizeOn, undefined)
+
+  const day = (iso) => isoDay(Date.parse(iso))
+  const check = (today) => verifyLicenseKey(record.key, publicJwk, '2099-01-01', undefined, today)
+  assert.equal((await check(day(created))).valid, true)
+  assert.equal((await check(record.payload.expires)).valid, true)
+  const lapsed = await check(isoDay(Date.parse(record.payload.expires) + 86_400_000))
+  assert.equal(lapsed.valid, false)
+  assert.equal(lapsed.reason, 'lapsed')
+
+  // Replaying the webhook must not mint or mail a second key.
+  const before = records().length
+  const replay = await post('/webhooks/lemonsqueezy', {
+    meta: { event_name: 'order_created' },
+    data: {
+      id: '950001',
+      attributes: {
+        status: 'paid',
+        user_email: 'solo@dev.test',
+        created_at: created,
+        first_order_item: { variant_id: 333 },
+      },
+    },
+  })
+  assert.equal((await replay.json()).status, 'duplicate')
   assert.equal(records().length, before)
 })
 

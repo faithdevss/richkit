@@ -46,7 +46,7 @@ function fatal(message) {
 
 if (!WEBHOOK_SECRET) fatal('LS_WEBHOOK_SECRET is required — without it anyone can mint keys.')
 const planCount = configurePlans(env)
-if (!planCount) fatal('Set at least one of VARIANT_STARTUP/BUSINESS/LIFETIME.')
+if (!planCount) fatal('Set at least one of VARIANT_SOLO/STARTUP/BUSINESS/LIFETIME.')
 
 let signing
 try {
@@ -135,6 +135,7 @@ async function issue(intent) {
     plan: intent.plan,
     issued: existing?.payload.issued ?? intent.issued,
     updatesUntil: intent.updatesUntil,
+    ...(intent.expires ? { expires: intent.expires } : {}),
   }
 
   const key = await signLicensePayload(payload, signing.privateKey)

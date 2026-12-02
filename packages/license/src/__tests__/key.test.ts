@@ -90,3 +90,58 @@ describe('verifyLicenseKey', () => {
     expect(decodeLicenseKey(key)).toEqual(payload)
   })
 })
+
+describe('solo keys', () => {
+  const solo = {
+    ...payload,
+    plan: 'solo' as const,
+    updatesUntil: null,
+    expires: '2027-09-19',
+  }
+
+  it('accepts a solo key up to and including its expiry day', async () => {
+    const { privateKey, publicJwk } = await makeKeyPair()
+    const key = await signLicensePayload(solo, privateKey)
+    for (const today of ['2026-09-19', '2027-09-19']) {
+      expect(await verifyLicenseKey(key, publicJwk, undefined, undefined, today)).toEqual({
+        valid: true,
+        payload: solo,
+      })
+    }
+  })
+
+  it('lapses the day after expiry, whatever release is running', async () => {
+    const { privateKey, publicJwk } = await makeKeyPair()
+    const key = await signLicensePayload(solo, privateKey)
+    expect(
+      await verifyLicenseKey(key, publicJwk, '2026-01-01', undefined, '2027-09-20'),
+    ).toMatchObject({
+      valid: false,
+      reason: 'lapsed',
+    })
+  })
+
+  it('does not let a paid key without expires lapse', async () => {
+    const { privateKey, publicJwk } = await makeKeyPair()
+    const key = await signLicensePayload({ ...payload, updatesUntil: null }, privateKey)
+    expect((await verifyLicenseKey(key, publicJwk, undefined, undefined, '2099-01-01')).valid).toBe(
+      true,
+    )
+  })
+
+  it('rejects a key whose expires was edited', async () => {
+    const { privateKey, publicJwk } = await makeKeyPair()
+    const key = await signLicensePayload(solo, privateKey)
+    const forged = await signLicensePayload({ ...solo, expires: '2099-01-01' }, privateKey)
+    const tampered = `${forged.split('.')[0]}.${key.split('.')[1]}`
+    expect(await verifyLicenseKey(tampered, publicJwk)).toMatchObject({
+      reason: 'invalid-signature',
+    })
+  })
+
+  it('treats a malformed expires as a malformed key', async () => {
+    const { privateKey, publicJwk } = await makeKeyPair()
+    const key = await signLicensePayload({ ...solo, expires: 'next year' }, privateKey)
+    expect(await verifyLicenseKey(key, publicJwk)).toMatchObject({ reason: 'malformed' })
+  })
+})

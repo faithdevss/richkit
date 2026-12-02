@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 import { privateKeyPath } from './paths.mjs'
 
-const PLANS = ['startup', 'business', 'lifetime', 'enterprise']
+const PLANS = ['solo', 'startup', 'business', 'lifetime', 'enterprise']
 
 const { values } = parseArgs({
   options: {

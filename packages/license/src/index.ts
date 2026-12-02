@@ -109,7 +109,10 @@ function apply(result: LicenseStatus) {
     warned = true
     console.warn(
       `[RichKit Pro] ${[...features].join(', ')} ${features.size === 1 ? 'is' : 'are'} unlicensed (${result.reason}). ` +
-        `Get a licence at ${PRICING_URL} and call setLicenseKey(). The editor keeps working.`,
+        `Get a licence at ${PRICING_URL} and call setLicenseKey(). The editor keeps working.` +
+        (result.reason === 'lapsed'
+          ? ' Your free solo key has lapsed: claim a new one to renew it.'
+          : ''),
     )
   }
   if (existing || !document.body) return

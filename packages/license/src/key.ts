@@ -3,7 +3,7 @@
 // base64url text, in the raw 64-byte form WebCrypto produces. Verification
 // needs only the public key, so it runs offline in any browser or in Node.
 
-export type LicensePlan = 'startup' | 'business' | 'lifetime' | 'enterprise'
+export type LicensePlan = 'solo' | 'startup' | 'business' | 'lifetime' | 'enterprise'
 
 export interface LicensePayload {
   /** Format version. Bump when the payload shape changes. */
@@ -21,6 +21,13 @@ export interface LicensePayload {
    */
   updatesUntil: string | null
   /**
+   * ISO date: the key stops being valid on this calendar day, whatever release
+   * is running. Unlike `updatesUntil` it is checked against today's date, so a
+   * lapsed key shows the unlicensed badge again. Free solo keys carry one, so
+   * the sole-developer claim has to be renewed; paid keys omit it.
+   */
+  expires?: string
+  /**
    * Optional hostnames the key is restricted to. `*.example.com` matches any
    * subdomain. Used for keys that ship in public bundles, such as our own
    * showcase, so copying one out of a page is useless elsewhere.
@@ -33,7 +40,13 @@ export type LicenseStatus =
   | {
       valid: false
       reason:
-        'missing' | 'malformed' | 'invalid-signature' | 'expired' | 'wrong-domain' | 'unconfigured'
+        | 'missing'
+        | 'malformed'
+        | 'invalid-signature'
+        | 'expired'
+        | 'lapsed'
+        | 'wrong-domain'
+        | 'unconfigured'
       payload?: LicensePayload
     }
 
@@ -64,10 +77,11 @@ function isPayload(value: unknown): value is LicensePayload {
     typeof p.id === 'string' &&
     typeof p.company === 'string' &&
     typeof p.email === 'string' &&
-    ['startup', 'business', 'lifetime', 'enterprise'].includes(p.plan as string) &&
+    ['solo', 'startup', 'business', 'lifetime', 'enterprise'].includes(p.plan as string) &&
     typeof p.issued === 'string' &&
     (p.updatesUntil === null ||
       (typeof p.updatesUntil === 'string' && ISO_DATE.test(p.updatesUntil))) &&
+    (p.expires === undefined || (typeof p.expires === 'string' && ISO_DATE.test(p.expires))) &&
     (p.domains === undefined ||
       (Array.isArray(p.domains) && p.domains.every((d) => typeof d === 'string')))
   )
@@ -99,13 +113,15 @@ export function matchesDomain(hostname: string, domains: string[]): boolean {
  * `releaseDate` is the ISO date of the build doing the checking. When it is
  * unknown (running from source, in tests) the key is treated as covering it.
  * `hostname` is checked against a domain-restricted key; when omitted the
- * restriction is not checked.
+ * restriction is not checked. `today` is the ISO date `expires` is compared
+ * with; it defaults to the current UTC date.
  */
 export async function verifyLicenseKey(
   key: string | null | undefined,
   publicKey: JsonWebKey | null,
   releaseDate?: string,
   hostname?: string,
+  today: string = new Date().toISOString().slice(0, 10),
 ): Promise<LicenseStatus> {
   if (!key || !key.trim()) return { valid: false, reason: 'missing' }
   if (!publicKey) return { valid: false, reason: 'unconfigured' }
@@ -131,6 +147,10 @@ export async function verifyLicenseKey(
   // ISO dates compare correctly as strings.
   if (payload.updatesUntil && releaseDate && releaseDate > payload.updatesUntil) {
     return { valid: false, reason: 'expired', payload }
+  }
+  // `expires` is inclusive: the key still works on the day it names.
+  if (payload.expires && today > payload.expires) {
+    return { valid: false, reason: 'lapsed', payload }
   }
   if (
     payload.domains?.length &&

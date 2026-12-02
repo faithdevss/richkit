@@ -30,6 +30,7 @@ export function configurePlans(env) {
       if (trimmed) PLAN_OF_VARIANT.set(trimmed, plan)
     }
   }
+  add(env.VARIANT_SOLO, 'solo')
   add(env.VARIANT_STARTUP, 'startup')
   add(env.VARIANT_BUSINESS, 'business')
   add(env.VARIANT_LIFETIME, 'lifetime')
@@ -41,6 +42,13 @@ export function planForVariant(variantId) {
 }
 
 const isoDate = (value) => new Date(value).toISOString().slice(0, 10)
+
+/** The same calendar day a year on (29 February rolls to 1 March). */
+function addYear(iso) {
+  const d = new Date(`${iso}T00:00:00Z`)
+  d.setUTCFullYear(d.getUTCFullYear() + 1)
+  return d.toISOString().slice(0, 10)
+}
 
 /**
  * Decide what a webhook should mint, or null to acknowledge and do nothing.
@@ -73,6 +81,22 @@ export function intentFor(body) {
     if (attrs.status === 'refunded') return null
     const plan = planForVariant(attrs.first_order_item?.variant_id)
     // Subscription orders are minted from subscription_created instead.
+    if (plan === 'solo') {
+      // Free sole-developer key: a $0 one-time order. Every release is covered,
+      // but the key lapses after a year, so the sole-developer claim is
+      // re-made (a new $0 order, a new key) rather than assumed for ever.
+      const issued = isoDate(attrs.created_at)
+      return {
+        licenseId: `ls_order_${data.id}`,
+        plan,
+        email: attrs.user_email,
+        company: company || attrs.user_name || attrs.user_email,
+        issued,
+        updatesUntil: null,
+        expires: addYear(issued),
+        orderId: String(data.id),
+      }
+    }
     if (plan !== 'lifetime') return null
     return {
       licenseId: `ls_order_${data.id}`,

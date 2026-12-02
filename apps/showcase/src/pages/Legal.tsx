@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 // check that the trading entity and contact route are real and reachable, and a
 // placeholder here is the most common reason a store gets rejected.
 const ENTITY = 'FaithDevs'
-const CONTACT_EMAIL = 'contact.faithdevs@gmail.com'
+const CONTACT_EMAIL = 'contact@faithdevs.com'
 const JURISDICTION = 'Bangladesh'
 const UPDATED = '14 November 2026'
 
@@ -119,8 +119,10 @@ export function Terms() {
       <p>
         <b>Solo developers use Pro free.</b> One person with no employees, contractors or
         co-developers, and not building for a team or company of more than one developer, may use
-        the Pro packages in production at no cost for as long as they stay solo. When a second
-        developer joins, a plan is required within 30 days.
+        the Pro packages in production at no cost for as long as they stay solo. A free solo key
+        removes the badge; it lasts 12 months and is claimed again to renew, each claim confirming
+        the developer is working alone. When a second developer joins, a plan is required within
+        30 days.
       </p>
 
       <h2>Renewal and expiry</h2>

@@ -2,6 +2,7 @@
 
 interface ImportMetaEnv {
   /** Lemon Squeezy buy URL for the Startup plan. Public; only opens a checkout. */
+  readonly VITE_LS_CHECKOUT_SOLO?: string
   readonly VITE_LS_CHECKOUT_STARTUP?: string
   /** Lemon Squeezy buy URL for the Business plan. */
   readonly VITE_LS_CHECKOUT_BUSINESS?: string
