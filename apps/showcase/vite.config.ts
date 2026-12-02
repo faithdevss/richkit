@@ -1,9 +1,9 @@
 import mdx from '@mdx-js/rollup'
 import react from '@vitejs/plugin-react'
 import remarkGfm from 'remark-gfm'
-import { copyFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
+import { seoPlugin } from './seo-plugin'
 
 // GitHub Pages serves a project site from /<repo>/, so the base has to be set
 // at build time. The Pages workflow derives it from GITHUB_REPOSITORY, which
@@ -11,20 +11,9 @@ import { defineConfig } from 'vite'
 // the site is at the domain root.
 const base = process.env.VITE_BASE ?? '/'
 
-/**
- * Pages has no rewrite rules, so a hard load of /docs/api/editor would 404.
- * It does serve 404.html for unmatched paths, and this is a client-routed SPA,
- * so handing back the same document lets the router resolve the URL itself.
- */
-function spaFallback() {
-  return {
-    name: 'spa-fallback-404',
-    closeBundle() {
-      const dist = resolve(import.meta.dirname, 'dist')
-      copyFileSync(resolve(dist, 'index.html'), resolve(dist, '404.html'))
-    },
-  }
-}
+// Absolute origin for canonical and sitemap URLs. The Pages workflow passes the
+// real one (custom domain or github.io); this default only matters locally.
+const origin = process.env.VITE_SITE_ORIGIN ?? 'https://faithdevss.github.io'
 
 export default defineConfig({
   base,
@@ -38,7 +27,11 @@ export default defineConfig({
       remarkPlugins: [remarkGfm],
     }),
     react(),
-    spaFallback(),
+    seoPlugin({
+      base,
+      origin,
+      examplesFile: resolve(import.meta.dirname, 'src/data/examples.tsx'),
+    }),
   ],
   server: { port: 5174 },
 })

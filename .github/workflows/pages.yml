@@ -43,6 +43,8 @@ jobs:
       - name: Build showcase
         env:
           VITE_BASE: ${{ steps.pages.outputs.base_path || format('/{0}/', github.event.repository.name) }}
+          # Canonical URLs and the sitemap need the absolute origin.
+          VITE_SITE_ORIGIN: ${{ steps.pages.outputs.origin || format('https://{0}.github.io', github.repository_owner) }}
           # Lemon Squeezy buy URLs ship in the bundle by design — they only
           # open a checkout. Leave these unset and the buy buttons fall back to
           # enquiry links rather than breaking the build.

@@ -5,6 +5,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { LogoMark } from '../components/LogoMark'
 import { ScrollManager } from '../components/ScrollManager'
 import { GitHubIcon, Icon, type IconName } from '../components/SiteIcons'
+import { useSeo } from '../lib/useSeo'
 
 const GITHUB = 'https://github.com/faithdevss/richkit'
 
@@ -141,6 +142,7 @@ export function SiteShell() {
   // the drawer covers the page, so any navigation out of it has to close it --
   // including a hash link back to a section of the page already open
   useEffect(() => setMenuOpen(false), [pathname, hash])
+  useSeo(pathname)
 
   return (
     <div className="site">

@@ -10,6 +10,8 @@ interface ImportMetaEnv {
   readonly VITE_LS_CHECKOUT_LIFETIME?: string
   /** RichKit Pro key for the showcase's own demos, domain-bound to the Pages host. */
   readonly VITE_RICHKIT_LICENSE_KEY?: string
+  /** Absolute site origin for canonical URLs, e.g. https://example.com. */
+  readonly VITE_SITE_ORIGIN?: string
 }
 
 interface ImportMeta {
