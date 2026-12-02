@@ -26,3 +26,6 @@ docs/design
 tests/e2e/probe*.mjs
 tests/e2e/shots*.mjs
 tests/e2e/verify.mjs
+
+# Downloaded CI log archives
+logs_*/
