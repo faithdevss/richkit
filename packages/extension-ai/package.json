@@ -30,15 +30,15 @@
     "@richkitjs/core": "workspace:*",
     "@richkitjs/extension-track-changes": "workspace:*",
     "@richkitjs/license": "workspace:*",
-    "prosemirror-model": "^1.25.11",
+    "prosemirror-model": "^1.25.13",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-view": "^1.42.3"
+    "prosemirror-view": "^1.42.9"
   },
   "devDependencies": {
-    "jsdom": "^30.1.0",
+    "jsdom": "^30.1.3",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.1"
   },
   "repository": {
     "type": "git",

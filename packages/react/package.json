@@ -45,17 +45,17 @@
     "@richkitjs/extension-word-count": "workspace:*",
     "@richkitjs/html": "workspace:*",
     "@richkitjs/markdown": "workspace:*",
-    "prosemirror-model": "^1.25.11",
+    "prosemirror-model": "^1.25.13",
     "prosemirror-state": "^1.4.4"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.1"
   },
   "repository": {
     "type": "git",

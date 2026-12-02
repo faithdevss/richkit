@@ -28,7 +28,7 @@
   "dependencies": {
     "@richkitjs/core": "workspace:*",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-view": "^1.42.3"
+    "prosemirror-view": "^1.42.9"
   },
   "devDependencies": {
     "tsup": "^8.5.1",

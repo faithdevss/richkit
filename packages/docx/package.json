@@ -28,8 +28,8 @@
   "dependencies": {
     "@richkitjs/core": "workspace:*",
     "@richkitjs/license": "workspace:*",
-    "docx": "^9.7.1",
-    "mammoth": "^1.12.3"
+    "docx": "^9.15.4",
+    "mammoth": "^1.13.0"
   },
   "devDependencies": {
     "tsup": "^8.5.1",

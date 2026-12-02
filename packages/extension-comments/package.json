@@ -28,7 +28,7 @@
   "dependencies": {
     "@richkitjs/core": "workspace:*",
     "@richkitjs/license": "workspace:*",
-    "prosemirror-model": "^1.25.11",
+    "prosemirror-model": "^1.25.13",
     "prosemirror-state": "^1.4.4"
   },
   "devDependencies": {

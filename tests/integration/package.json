@@ -48,9 +48,9 @@
     "@richkitjs/starter-kit": "workspace:*"
   },
   "devDependencies": {
-    "jsdom": "^30.1.0",
+    "jsdom": "^30.1.3",
     "prosemirror-state": "^1.4.4",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.1"
   }
 }
