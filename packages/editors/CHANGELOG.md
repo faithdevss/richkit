@@ -1,5 +1,11 @@
 # @richkitjs/editors
 
+## 0.5.1
+
+### Patch Changes
+
+- @richkitjs/react@0.5.1
+
 ## 0.5.0
 
 ### Minor Changes

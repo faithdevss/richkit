@@ -1,5 +1,14 @@
 # @richkitjs/react
 
+## 0.5.1
+
+### Patch Changes
+
+- @richkitjs/docx@0.5.0
+  - @richkitjs/extension-ai@0.5.0
+  - @richkitjs/extension-comments@0.5.0
+  - @richkitjs/extension-track-changes@0.5.0
+
 ## 0.5.0
 
 ### Minor Changes
